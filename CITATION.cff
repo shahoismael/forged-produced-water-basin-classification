@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Produced-water analyses forged within laboratory error can mislead machine learning classification of basin of origin: code and results"
+version: 1.0.0
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/shahoismael/forged-produced-water-basin-classification"
+type: software
+authors:
+  - family-names: Hassen
+    given-names: Shaho Ismael
+    orcid: "https://orcid.org/0000-0002-6403-7748"
+    affiliation: "Department of Chemical and Petrochemical Engineering, College of Engineering, Salahaddin University-Erbil"
+  - family-names: Sulaiman
+    given-names: Dashti Arif
+    orcid: "https://orcid.org/0009-0004-1212-7946"
+    affiliation: "Department of Chemical and Petrochemical Engineering, College of Engineering, Salahaddin University-Erbil"
+  - family-names: Abdulkhader
+    given-names: Serwan Ibrahem
+    orcid: "https://orcid.org/0000-0003-1411-6322"
+    affiliation: "Department of Chemical and Petrochemical Engineering, College of Engineering, Salahaddin University-Erbil"
+keywords:
+  - produced water
+  - geochemical fingerprinting
+  - adversarial machine learning
+  - data falsification
+  - charge balance

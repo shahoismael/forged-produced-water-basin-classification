@@ -1,0 +1,5 @@
+reports,n,split,accuracy,balanced_accuracy
+all pilot,14068,random split,69.79,62.29
+all pilot,14068,split by block,49.94,37.6
+over 10 km away,6575,random split,71.81,60.79
+over 10 km away,6575,split by block,50.83,37.81

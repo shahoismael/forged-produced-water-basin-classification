@@ -1,0 +1,15 @@
+{
+ "same model as the main study": 1.0,
+ "genuine undecided, reviewer 90%": 0.35,
+ "genuine undecided, reviewer 50%": 0.695,
+ "genuine undecided, reviewer 80% (main)": 0.525,
+ "test reports passing, CBE 2%": 0.822650840751731,
+ "test reports passing, CBE 5%": 0.8999010880316518,
+ "test reports passing, CBE 10%": 0.9344213649851631,
+ "balanced accuracy, raw concentrations": 0.369832071770351,
+ "balanced accuracy, 1% wrong training reports": 0.3758655963472735,
+ "balanced accuracy, 5% wrong training reports": 0.3776659456809341,
+ "balanced accuracy, forest": 0.38242306556778344,
+ "balanced accuracy, boosting": 0.3686792035670379,
+ "balanced accuracy, network": 0.3297920466231951
+}

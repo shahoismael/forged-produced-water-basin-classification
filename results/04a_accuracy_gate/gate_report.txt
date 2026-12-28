@@ -1,0 +1,35 @@
+PAPER C - ACCURACY GATE
+============================================================
+65,854 reports. Training: 51,786 in main blocks. Scoring: 14,068 in 140 pilot blocks
+
+SINGLE BASINS  (19 classes)
+  Model: extratrees, 6 inputs per split, at least 5 reports per leaf, class weights balanced
+  all pilot reports: balanced accuracy 45.5% (95% interval 40.9% to 47.4%), accuracy 47.7%
+      random split 65.5%, accuracy 64.0%; drop in balanced accuracy 20.0 points (95% interval 16.7 to 20.9)
+  over 10 km away: balanced accuracy 46.8% (95% interval 40.6% to 49.3%), accuracy 52.5%
+      random split 66.8%, accuracy 69.4%; drop in balanced accuracy 20.0 points (95% interval 16.7 to 20.8)
+  Range over 5 seeds: 45.3% to 45.6%
+  GATE: needs 38.4%, reached 45.5%, skill 0.425 against 0.35: PASS
+                         pilot_reports  pilot_blocks  correct most_often_taken_for  share
+  Anadarko                         820             1    0.291               Denver  0.310
+  Arkla                            397             1    0.506            Williston  0.201
+  Big Horn                         552             1    0.650               Denver  0.091
+  Central Kansas Uplift            457             1    0.665             Sedgwick  0.083
+  Chautauqua Platform              761             2    0.705             Sedgwick  0.104
+  Denver                           266            10    0.463           Gulf Coast  0.144
+  East Texas                       519             1    0.321           Gulf Coast  0.304
+  Greater Green River             1603            10    0.619           Wind River  0.060
+  Gulf Coast                      1723            32    0.633  Greater Green River  0.057
+  Illinois                         394            15    0.428              Permian  0.148
+  Michigan                         117            11    0.832                Arkla  0.043
+  Paradox                          158             1    0.091              Permian  0.222
+  Permian                         1578            16    0.323              Paradox  0.146
+  Powder River                     968             6    0.140               Denver  0.198
+  San Juan                         663             1    0.178             Big Horn  0.291
+  Sedgwick                         200             1    0.365             Illinois  0.188
+  Southern Oklahoma                206             1    0.612             Michigan  0.117
+  Williston                       2033            28    0.661              Permian  0.041
+  Wind River                       653             1    0.165             Big Horn  0.476
+
+RESULT: continue with single basins
+Time this run: 14 min. Files written to: results\04a_accuracy_gate

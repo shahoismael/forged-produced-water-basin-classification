@@ -1,0 +1,54 @@
+PAPER C - ROBUSTNESS CHECKS (seed 1 of each fold, half of the forged reports)
+==============================================================================
+1,000 forged reports. Same classifier as the main study: 100.0% of decisions agree
+
+1. SEARCH EFFORT (Guided success)
+  250 attempts                                               43.4%  (39.7% to 47.1%)
+  1,000 attempts                                             44.9%  (41.2% to 48.5%)
+  4,000 attempts                                             44.9%  (41.4% to 48.6%)
+
+2. FORGER WITH MORE EFFORT THAN THE REVIEWER
+  Forger 4,000, reviewer 1,000 attempts: caught             100.0%  (100.0% to 100.0%)
+
+3. REVIEWER ASSUMES ANOTHER LIMIT (forger at 80%)
+  Reviewer at 90%: Guided successes caught                   81.3%  (77.6% to 84.8%)
+                                                            genuine undecided 34.7%
+  Reviewer at 50%: Guided successes caught                  100.0%  (100.0% to 100.0%)
+                                                            genuine undecided 67.4%
+  Reviewer at 80% (main): genuine undecided                  49.2%
+
+4. CHARGE BALANCE TOLERANCE
+  ±2%: Guided success (test reports passing 82.6%)           42.0%  (38.4% to 45.6%)
+  ±5%: Guided success (test reports passing 90.5%)           44.9%  (41.2% to 48.5%)
+  ±10%: Guided success (test reports passing 93.8%)          44.9%  (41.2% to 48.5%)
+
+5. RAW CONCENTRATIONS
+  Balanced accuracy: log-ratios / raw                        38.0% / 37.9%
+  Guided success, raw model                                  35.1%  (31.6% to 38.5%)
+
+6. WRONG REPORTS HIDDEN IN THE TRAINING DATA
+  1%: balanced accuracy                                      37.7%
+  1%: Guided success                                         42.6%  (38.9% to 46.6%)
+  5%: balanced accuracy                                      37.8%
+  5%: Guided success                                         40.3%  (36.7% to 43.9%)
+
+7. OTHER CLASSIFIERS (reports that all three get right)
+  Reports used: 504 of 1,000
+  forest     balanced accuracy 38.0%
+      Random search success                                  23.4%  (19.8% to 27.2%)
+      Guided success                                         25.6%  (21.8% to 29.4%)
+      Guided minus Random search                              2.2%  (0.8% to 3.8%)
+  boosting   balanced accuracy 36.7%
+      Random search success                                  42.5%  (37.8% to 47.4%)
+      Guided success                                         43.8%  (39.1% to 49.0%)
+      Guided minus Random search                              1.4%  (-0.4% to 3.1%)
+  network    balanced accuracy 33.0%
+      Random search success                                  21.2%  (17.6% to 24.7%)
+      Guided success                                         22.6%  (18.9% to 26.4%)
+      Guided minus Random search                              1.4%  (0.4% to 2.5%)
+
+8. BLOCK SIZE (main blocks, 5 folds, 200 trees)
+  Balanced accuracy, 0.5 degree / 1 degree blocks            37.3% / 30.8%
+
+Not run: zeros and values below detection (removed by script 2, so a new split would be needed).
+Already in the main tables: survival 90% and 50%, with and without Breit (2002), exactly balanced or not.

@@ -1,0 +1,114 @@
+PAPER C - CHECKS ASKED FOR BY THE INTERNAL REVIEW (exploratory, seed 1 of each fold)
+======================================================================================
+
+1. RATES WEIGHTED BY THE REAL NUMBER OF REPORTS (the main study counts every basin about equally)
+  Honest re-test                                              7.7%  (6.5% to 9.0%)
+  Random search                                              31.8%  (27.8% to 36.1%)
+  Guided                                                     34.3%  (30.1% to 38.7%)
+  Guided, 90% limit                                          21.8%  (18.9% to 25.1%)
+  Guided, 50% limit                                          48.9%  (43.5% to 54.5%)
+  Outside                                                    13.5%  (11.2% to 16.0%)
+  Careless                                                    5.4%  (4.4% to 6.5%)
+  Blending                                                    2.7%  (2.1% to 3.4%)
+  Copying                                                    86.2%  (84.9% to 87.4%)
+  Genuine undecided, boundary check                          47.7%  (44.2% to 51.5%)
+  Genuine undecided, cut-off                                 46.8%  (43.4% to 50.4%)
+  Genuine right, decided by check                            52.6%  (46.5% to 58.5%)
+  Genuine right, decided by cut-off                          54.9%  (48.9% to 60.5%)
+  guided50: caught by check                                  86.2%  (83.5% to 88.7%)
+  guided50: caught by cut-off                                52.8%  (47.7% to 58.1%)
+  guided: caught by check                                   100.0%  (100.0% to 100.0%)
+  guided: caught by cut-off                                  77.0%  (72.5% to 81.5%)
+  outside: caught by check                                  100.0%  (100.0% to 100.0%)
+  outside: caught by cut-off                                 88.7%  (84.1% to 92.5%)
+
+   Main tests with 100,000 bootstrap samples
+  H1 p = 0.00002, H2 p = 0.00002; after Holm 0.00004 and 0.00004. Smallest possible after Holm: 0.00004
+
+2. LABORATORY ERROR AND RE-TEST RULE (2,000 forged reports; the 80% chance stays the same)
+  rule 20%, error 0.054 (main): guided                       45.4%  (42.1% to 48.7%)
+  rule 20%, error 0.054 (main): honest re-test               10.8%  (9.3% to 12.2%)
+  rule 20%, error 0.054 (main): genuine undecided            50.4%
+  rule 20%, error 0.03: guided                               63.8%  (60.4% to 67.2%)
+  rule 20%, error 0.03: honest re-test                        6.4%  (5.4% to 7.5%)
+  rule 20%, error 0.03: genuine undecided                    68.3%
+  rule 20%, error 0.045: guided                              54.8%  (51.4% to 58.2%)
+  rule 20%, error 0.045: honest re-test                       9.9%  (8.5% to 11.4%)
+  rule 20%, error 0.045: genuine undecided                   58.9%
+  rule 20%, error 0.063: guided                              31.4%  (28.6% to 34.5%)
+  rule 20%, error 0.063: honest re-test                      14.1%  (12.4% to 15.9%)
+  rule 20%, error 0.063: genuine undecided                   35.0%
+  rule 10%, error 0.027: guided                              26.8%  (24.2% to 29.3%)
+  rule 10%, error 0.027: honest re-test                       5.5%  (4.6% to 6.5%)
+  rule 10%, error 0.027: genuine undecided                   31.3%
+  rule 15%, error 0.0405: guided                             36.9%  (33.9% to 39.9%)
+  rule 15%, error 0.0405: honest re-test                      8.9%  (7.6% to 10.4%)
+  rule 15%, error 0.0405: genuine undecided                  41.2%
+  rule 30%, error 0.081: guided                              59.6%  (56.1% to 63.1%)
+  rule 30%, error 0.081: honest re-test                      17.2%  (15.3% to 19.1%)
+  rule 30%, error 0.081: genuine undecided                   64.9%
+
+3. FORGER AT THE 50% LIMIT WHO KNOWS THE DEFENCE
+  Unaware forger: success before any check                   62.0%  (58.6% to 65.4%)
+  Unaware forger: success left after boundary check          10.5%  (9.1% to 11.9%)
+  Unaware forger: success left after cut-off                 29.8%  (26.9% to 32.8%)
+  Knows the boundary check: success before the check         62.0%  (58.5% to 65.4%)
+  Knows the boundary check: caught                           81.7%  (79.1% to 84.1%)
+  Knows the boundary check: success left                     11.3%  (9.7% to 13.1%)
+  Knows the simple check: success before the check           62.0%  (58.5% to 65.4%)
+  Knows the simple check: caught                             87.3%  (85.3% to 89.3%)
+  Knows the simple check: success left                        7.8%  (6.6% to 9.1%)
+  Knows the cut-off: success left                            19.2%  (17.0% to 21.8%)
+  Difference, cut-off minus boundary check                    7.9%  (6.1% to 9.8%)
+  Difference, simple check minus boundary check              -3.5%  (-4.7% to -2.3%)
+
+4. OUTSIDE FORGER
+  Copy trained on other blocks (main study)                  19.3%  (17.1% to 21.6%)
+  Copy trained on the same public reports                    40.4%  (37.2% to 43.8%)
+  Guided, with access to the classifier                      45.4%  (42.1% to 48.7%)
+
+5. FORGER AIMED AT A NEARBY BASIN
+  Success, the nearest other basin                            8.9%  (7.1% to 10.8%)
+  Reports with another basin within 250 km                   75.9%  (71.6% to 80.3%)
+  Success, any other basin within 250 km                     23.6%  (20.1% to 27.2%)
+  Same, among reports that have such a basin                 31.1%  (26.8% to 35.3%)
+
+6. WHERE THE GUIDED FORGERIES POINT (907 successful of 2,000)
+  Distance to the nearest report of the new basin: middle value 342 km, middle half 115 to 710 km
+  Successful and pointing to the nearest other basin          6.0%  (4.5% to 7.6%)
+  Successful and new basin within 100 km                     10.4%  (7.9% to 12.9%)
+  Successful and new basin within 250 km                     19.4%  (16.3% to 22.3%)
+  Successful and new basin within 500 km                     27.1%  (23.8% to 30.4%)
+
+7. SIMPLE CHECK: chance that random laboratory error moves the basin
+  Genuine undecided, boundary check                          50.4%  (47.4% to 53.2%)
+  Genuine right among decided, boundary check                46.3%  (41.7% to 51.0%)
+  Genuine undecided, cut-off                                 50.4%  (47.6% to 53.0%)
+  Genuine right among decided, cut-off                       49.6%  (45.0% to 54.3%)
+  Genuine undecided, simple check                            50.4%  (47.7% to 53.2%)
+  Genuine right among decided, simple check                  45.8%  (41.2% to 50.4%)
+  Genuine reports with a chance above 5%                     41.5%  (38.9% to 44.2%)
+  Genuine reports with a chance above 20%                    25.9%  (23.7% to 28.3%)
+  Genuine reports: mean chance                               12.6%
+  guided50: caught by boundary check                         83.1%  (81.0% to 85.0%)
+  guided50: caught by cut-off                                52.0%  (48.5% to 55.5%)
+  guided50: caught by simple check                           87.6%  (85.8% to 89.4%)
+  guided: caught by boundary check                          100.0%  (100.0% to 100.0%)
+  guided: caught by cut-off                                  73.9%  (69.9% to 77.8%)
+  guided: caught by simple check                             99.1%  (98.4% to 99.7%)
+  outside: caught by boundary check                         100.0%  (100.0% to 100.0%)
+  outside: caught by cut-off                                 86.3%  (82.9% to 89.5%)
+  outside: caught by simple check                            99.7%  (99.2% to 100.0%)
+
+8. USGS QUALITY CRITERIA (pH not included)
+  Mg above Ca                                                2,170 of 65,854 (3.3%)
+  K above Cl                                                   164 of 65,854 (0.2%)
+  K above 5 x Na                                                30 of 65,854 (0.0%)
+  charge balance beyond 15%                                  1,090 of 65,854 (1.7%)
+  Any criterion                                              3,359 (5.1%)
+  Balanced accuracy, all (mean of folds)                     38.0%
+  Balanced accuracy, culled test (mean of folds)             37.8%
+  Balanced accuracy, culled train and test (mean of folds)   37.7%
+  Guided success, all culled                                 44.1%  (40.7% to 47.5%)
+  Published settings: balanced accuracy / accuracy           33.7% / 50.6%
+  Published settings: guided success                         49.4%  (45.4% to 53.1%)

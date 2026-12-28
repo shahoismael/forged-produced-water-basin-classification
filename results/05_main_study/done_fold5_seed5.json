@@ -1,0 +1,49 @@
+{
+ "fold": 5,
+ "seed": 5,
+ "cut_off": 0.13127297298151197,
+ "detectors": {
+  "ion-ratio outlier": {
+   "false_alarms": 0.008705975464978234,
+   "reset": false,
+   "guided": 0.0125,
+   "outside": 0.0125,
+   "careless": 0.0125,
+   "blending": 0.0125,
+   "copying": 0.005
+  },
+  "cross-ion prediction": {
+   "false_alarms": 0.00593589236248516,
+   "reset": false,
+   "guided": 0.0075,
+   "outside": 0.0075,
+   "careless": 0.0075,
+   "blending": 0.0075,
+   "copying": 0.0
+  },
+  "claimed basin": {
+   "false_alarms": 0.010882469331222795,
+   "reset": false,
+   "guided": 0.0,
+   "outside": 0.0,
+   "careless": 0.0,
+   "blending": 0.0,
+   "copying": 0.01
+  },
+  "trained detector": {
+   "false_alarms": 0.009299564701226752,
+   "reset": false,
+   "guided": 0.005,
+   "outside": 0.005,
+   "careless": 0.1325,
+   "blending": 0.025,
+   "copying": 0.0025
+  }
+ },
+ "rules": {
+  "survival": true,
+  "standard_check": true,
+  "digits": true,
+  "blocks": true
+ }
+}

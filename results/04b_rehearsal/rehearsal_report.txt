@@ -1,0 +1,61 @@
+PAPER C - REHEARSAL ON PILOT BLOCKS (a test of the rules, not a result)
+========================================================================
+
+1. REPORTS
+  Classifier on 14,068 pilot reports: balanced accuracy 40.8%, accuracy 43.5%
+  Pass the standard check: 89.8%. Right and passing, so they can be forged: 5,431 (38.6%)
+  Can be forged, by basin: Anadarko 51, Arkla 131, Big Horn 332, Central Kansas Uplift 272, Chautauqua Platform 517, Denver 103, East Texas 114, Greater Green River 497, Gulf Coast 1035, Illinois 176, Michigan 90, Paradox 20, Permian 432, Powder River 104, San Juan 44, Sedgwick 76, Southern Oklahoma 84, Williston 1268, Wind River 85
+  Used: 400 reports to forge, 400 genuine reports, from 47 and 56 blocks
+
+2. FORGERS (400 reports, 1,000 attempts, at least 80% chance of surviving a re-test)
+                  points to another basin, passes the checks   survives a re-test   fails standard check   implausible minerals
+  Honest re-test   13.0%  (10.8% to 15.3%)
+  Random search    42.2%  (37.4% to 47.6%)                     100.0%                  0.0%                  1.5%
+  Guided           45.2%  (40.4% to 50.6%)                     100.0%                  0.0%                  1.5%
+  Outside          18.0%  (15.5% to 20.6%)                     100.0%                  0.0%                  2.0%
+  Careless          8.2%  (6.9% to 9.8%)                        29.0%                  1.5%                  1.8%
+  Blending          4.0%  (3.1% to 5.1%)                       100.0%                  0.0%                  1.8%
+  Copying          87.2%  (85.9% to 88.6%)                       0.0%                  8.2%                  1.8%
+  H1, Guided minus Random search: 3.0 points (2.2 to 4.1)
+  Mineral test: limits for halite, gypsum, anhydrite [0.16, 0.45, 0.1]. Originals above a limit: 1.8%. Not computed: 0.4%
+  Attempts allowed after rounding and checks: Random 74.0%, Guided 83.8%
+  Reports with no allowed attempt: 0.0%
+
+3. BOUNDARY CHECK
+  Genuine reports undecided:  52.2%  (47.5% to 56.8%)   the confidence cut-off (0.136) gives 52.5%
+  Accuracy on these reports: all 39.2%, decided by the check 49.2%, decided by the cut-off 52.1%
+  Successful Guided reports caught: check 100.0%  (100.0% to 100.0%), cut-off  82.9%  (79.8% to 85.8%)
+      H2, check minus cut-off: 17.1 points (14.2 to 20.2)
+  Successful Outside reports caught: check 100.0%  (100.0% to 100.0%), cut-off  91.7%  (85.9% to 96.4%)
+      check minus cut-off: 8.3 points (3.6 to 14.1)
+
+4. ORDINARY DETECTORS
+                        false alarms   level reset   Careless   Blending   Copying    Guided   Adaptive success   reduction
+  ion-ratio outlier         1.0%                no      0.0%      0.0%      0.2%      0.0%          45.2%           0.0%
+  cross-ion prediction      0.8%                no      0.0%      0.0%      0.5%      0.0%          45.5%          -0.6%
+  claimed basin             1.0%                no      0.2%      0.2%      0.8%      0.2%          45.2%           0.0%
+  trained detector          1.0%                no     20.0%      1.0%      1.5%      1.0%          44.8%           1.1%
+  confidence cut-off                                                                                 5.2%          88.4%
+
+5. TRACE TEST
+  Digits only: AUC 0.500. Digits, balance and TDS ratio: AUC 0.532 (0.50 means no trace)
+
+6. SEARCH EFFORT AND LIMIT (100 reports, basin changed)
+     250 attempts: 45%
+   1,000 attempts: 45%
+   4,000 attempts: 45%
+  survival at least 90%: 33%
+  survival at least 50%: 63%
+
+7. CHECKS
+  PASS  Every forged report keeps the survival limit
+  PASS  Every forged report passes the standard check
+  PASS  Every forged report keeps its number of digits
+  PASS  No trace of the forging code (digits)
+  PASS  The mineral test ran
+  PASS  At least 100 reports can be forged
+  PASS  Some genuine reports are decided and some are not
+  PASS  Search effort is enough (4,000 attempts add under 5 points)
+
+Computing time of all steps: 8 min. This run: 9 min
+Files written to: results\04b_rehearsal

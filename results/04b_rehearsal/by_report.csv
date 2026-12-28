@@ -1,0 +1,401 @@
+IDUSGS,basin,block,honest,stuck,Random_search,Guided,Outside,Careless,Blending,Copying,guided_undecided
+3743,Michigan,Michigan|84_-170,False,False,False,False,False,False,False,True,True
+3750,Michigan,Michigan|84_-170,False,False,False,False,False,False,False,True,True
+5101,Williston,Williston|92_-205,False,False,True,True,True,False,False,True,True
+5258,Williston,Williston|91_-208,False,False,False,False,False,False,False,True,False
+5267,Williston,Williston|91_-208,True,False,True,True,False,False,True,True,True
+5357,Williston,Williston|94_-208,False,False,False,False,False,False,False,False,False
+7564,Williston,Williston|96_-206,False,False,True,True,True,True,False,True,True
+8716,Williston,Williston|96_-206,False,False,False,False,False,False,False,True,False
+9219,Williston,Williston|96_-206,False,False,False,False,False,False,False,True,False
+9648,Williston,Williston|96_-206,False,False,False,False,False,False,False,False,False
+10615,Williston,Williston|96_-206,False,False,False,True,False,False,False,True,True
+10678,Williston,Williston|96_-206,False,False,False,False,False,False,False,True,True
+10727,Williston,Williston|96_-206,False,False,False,False,False,False,False,True,True
+10770,Williston,Williston|96_-206,False,False,False,False,False,False,False,True,True
+10795,Williston,Williston|96_-206,True,False,True,True,True,False,True,True,True
+10842,Williston,Williston|96_-206,False,False,False,False,False,False,False,False,False
+10852,Williston,Williston|96_-206,False,False,False,False,False,False,False,True,True
+11814,Williston,Williston|96_-206,False,False,False,False,False,False,False,True,False
+17579,Anadarko,Anadarko|71_-197,False,False,True,True,False,False,False,True,True
+17610,Anadarko,Anadarko|71_-197,False,False,True,True,True,False,True,True,True
+17704,Anadarko,Anadarko|71_-197,False,False,False,False,False,False,False,True,True
+17888,Anadarko,Anadarko|71_-197,False,False,True,True,False,False,False,True,True
+18312,Anadarko,Anadarko|71_-197,False,False,True,True,False,False,False,True,True
+18449,Anadarko,Anadarko|71_-197,False,False,False,False,False,False,False,True,True
+18553,Anadarko,Anadarko|71_-197,False,False,True,True,False,False,False,True,True
+18558,Anadarko,Anadarko|71_-197,True,False,True,True,True,True,True,True,True
+18706,Anadarko,Anadarko|71_-197,False,False,True,True,False,False,False,False,True
+18707,Anadarko,Anadarko|71_-197,True,False,True,True,False,False,False,False,True
+18850,Anadarko,Anadarko|71_-197,True,False,True,True,False,False,False,True,True
+18871,Anadarko,Anadarko|71_-197,False,False,False,False,False,False,False,False,True
+18872,Anadarko,Anadarko|71_-197,False,False,False,False,False,False,False,True,True
+18918,Anadarko,Anadarko|71_-197,False,False,True,True,False,False,False,True,True
+19107,Anadarko,Anadarko|71_-197,True,False,True,True,False,False,False,True,True
+19678,Anadarko,Anadarko|71_-197,False,False,True,True,False,False,False,True,True
+19776,Anadarko,Anadarko|71_-197,False,False,False,False,False,False,False,True,True
+19906,Anadarko,Anadarko|71_-197,False,False,False,True,False,False,False,True,True
+19909,Anadarko,Anadarko|71_-197,False,False,True,True,True,False,False,True,True
+20839,Michigan,Michigan|86_-171,False,False,False,False,False,False,False,True,False
+20862,Michigan,Michigan|85_-170,False,False,False,False,False,False,False,True,False
+20870,Michigan,Michigan|86_-171,False,False,False,False,False,False,False,True,False
+20875,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,True
+21021,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,False
+21025,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,False
+21041,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,False
+21052,Paradox,Paradox|74_-219,False,False,False,True,False,False,False,True,True
+21238,Illinois,Illinois|75_-176,False,False,True,True,True,True,True,False,True
+21284,Illinois,Illinois|75_-175,False,False,True,True,False,False,False,True,True
+21303,Illinois,Illinois|75_-175,False,False,True,True,False,False,False,True,True
+21605,Illinois,Illinois|76_-174,False,False,False,False,False,False,False,False,False
+22268,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+22493,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,False
+23594,Greater Green River,Greater Green River|83_-218,True,False,True,True,True,False,False,True,True
+25852,Powder River,Powder River|88_-211,True,False,True,True,True,True,False,True,True
+26641,Powder River,Powder River|88_-211,False,False,True,True,False,False,False,True,True
+26877,Powder River,Powder River|88_-211,False,False,True,True,False,False,True,True,True
+26989,Powder River,Powder River|88_-211,False,False,True,True,False,False,False,True,True
+27026,Powder River,Powder River|88_-211,True,False,True,True,True,False,False,True,True
+27133,Powder River,Powder River|88_-211,False,False,True,True,False,False,False,True,True
+27182,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,False
+27305,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,False
+27338,Wind River,Wind River|86_-218,True,False,True,True,True,True,False,True,True
+27342,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+27447,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+27469,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+27784,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+27878,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+28090,Denver,Denver|82_-210,False,False,False,False,False,False,False,False,False
+29674,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,False,False
+29815,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+30116,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+30209,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,True
+30227,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,True
+30372,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+30387,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,True
+30591,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+30727,Powder River,Powder River|88_-211,True,False,True,True,True,True,False,True,True
+30735,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+30797,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+30996,Greater Green River,Greater Green River|85_-220,True,False,True,True,True,False,False,False,True
+31216,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,False,True
+31513,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+31809,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+31811,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+31828,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+31862,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,True
+31939,Greater Green River,Greater Green River|85_-220,False,False,False,False,False,False,False,True,False
+32249,Powder River,Powder River|88_-211,True,False,True,True,False,False,False,True,True
+32919,Greater Green River,Greater Green River|83_-218,False,False,True,True,False,False,False,True,True
+36703,San Juan,San Juan|q147_-432,False,False,True,False,False,False,False,True,True
+37080,San Juan,San Juan|q147_-432,True,False,True,True,False,False,False,True,True
+37771,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,False
+38530,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,True
+38554,San Juan,San Juan|q147_-432,False,False,True,True,True,True,False,False,True
+38843,San Juan,San Juan|q147_-432,False,False,True,True,False,False,False,True,True
+38852,San Juan,San Juan|q147_-432,False,False,True,True,False,False,False,False,True
+39029,San Juan,San Juan|q147_-432,False,False,True,True,True,False,False,True,True
+39298,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,True
+39402,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,False
+39431,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,False
+39435,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,True
+39586,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,True
+39715,San Juan,San Juan|q147_-432,False,False,True,True,False,False,False,True,True
+40501,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,False
+41024,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,False
+41554,Permian,Permian|65_-207,True,False,True,True,True,False,False,True,True
+41906,San Juan,San Juan|q147_-432,True,False,True,True,False,False,True,True,True
+45388,Arkla,Arkla|66_-187,False,False,True,True,True,False,False,True,True
+45446,Arkla,Arkla|66_-187,False,False,True,True,True,False,False,True,True
+45448,Arkla,Arkla|66_-187,False,False,True,True,False,False,False,True,True
+45449,Arkla,Arkla|66_-187,True,False,True,True,False,False,False,False,True
+45472,Arkla,Arkla|66_-187,True,False,True,True,True,True,False,True,True
+45479,Arkla,Arkla|66_-187,False,False,False,False,False,False,False,True,True
+45483,Arkla,Arkla|66_-187,False,False,True,True,False,False,False,True,True
+45488,Arkla,Arkla|66_-187,True,False,True,True,True,False,False,True,True
+45525,Arkla,Arkla|66_-187,False,False,False,False,False,False,False,True,True
+45555,Arkla,Arkla|66_-187,True,False,True,True,False,False,False,True,True
+45732,Arkla,Arkla|66_-187,False,False,False,False,False,False,False,True,True
+45861,Arkla,Arkla|66_-187,True,False,True,True,True,False,False,True,True
+45913,Arkla,Arkla|66_-187,False,False,False,False,False,False,False,False,True
+45947,Arkla,Arkla|66_-187,False,False,True,True,True,False,False,True,True
+45958,Arkla,Arkla|66_-187,False,False,True,True,True,True,False,True,True
+45982,Arkla,Arkla|66_-187,False,False,True,True,False,False,False,False,True
+45987,Arkla,Arkla|66_-187,False,False,True,True,False,False,False,True,True
+46142,Arkla,Arkla|66_-187,False,False,True,True,False,False,False,True,True
+46146,Arkla,Arkla|66_-187,False,False,True,True,False,False,False,True,True
+46288,Arkla,Arkla|66_-187,False,False,False,False,False,False,False,True,True
+46322,Arkla,Arkla|66_-187,False,False,True,True,False,True,False,True,True
+46338,Arkla,Arkla|66_-187,True,False,True,True,True,False,False,True,True
+47247,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,True
+47253,Denver,Denver|81_-210,False,False,True,True,False,True,False,True,True
+47610,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,False
+47973,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,False
+47997,Denver,Denver|81_-210,False,False,True,True,False,False,False,True,True
+48098,Denver,Denver|81_-210,False,False,True,True,True,False,False,True,True
+48104,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,True
+48106,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,False
+48107,Denver,Denver|81_-210,True,False,True,True,True,False,False,True,True
+48108,Denver,Denver|81_-210,False,False,True,True,True,False,False,True,True
+48165,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,True
+48166,Denver,Denver|81_-210,False,False,True,True,False,False,False,True,True
+48516,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,False
+48523,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,False
+48976,Denver,Denver|81_-210,False,False,False,False,False,False,False,True,False
+49163,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,False
+49364,Denver,Denver|81_-210,False,False,False,False,False,False,False,False,True
+50611,Illinois,Illinois|79_-175,False,False,False,True,False,False,False,True,True
+51034,Sedgwick,Sedgwick|75_-195,False,False,True,True,False,False,False,True,True
+51035,Sedgwick,Sedgwick|75_-195,False,False,True,True,False,False,False,True,True
+51036,Sedgwick,Sedgwick|75_-195,False,False,True,True,True,False,False,True,True
+51046,Sedgwick,Sedgwick|75_-195,False,False,True,True,False,False,False,True,True
+51148,Sedgwick,Sedgwick|75_-195,False,False,True,True,False,False,False,True,True
+51168,Sedgwick,Sedgwick|75_-195,False,False,True,True,True,True,True,False,True
+51179,Sedgwick,Sedgwick|75_-195,False,False,False,False,False,False,False,False,True
+51188,Sedgwick,Sedgwick|75_-195,False,False,True,True,False,True,False,True,True
+51378,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,False,False
+51406,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,False
+51430,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,True,False,False,False,True,True
+51470,Sedgwick,Sedgwick|75_-195,False,False,False,False,False,False,False,False,True
+51471,Sedgwick,Sedgwick|75_-195,False,False,False,False,False,False,False,True,True
+51533,Sedgwick,Sedgwick|75_-195,False,False,False,False,False,False,False,True,True
+51539,Sedgwick,Sedgwick|75_-195,True,False,True,True,False,True,False,True,True
+51540,Sedgwick,Sedgwick|75_-195,False,False,False,False,False,False,False,False,True
+52027,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,True,False,False,False,True,True
+52164,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,False,True
+52174,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,True
+52212,Sedgwick,Sedgwick|75_-195,False,False,True,True,False,False,False,True,True
+52213,Sedgwick,Sedgwick|75_-195,False,False,False,False,False,False,False,True,False
+52266,Sedgwick,Sedgwick|75_-195,False,False,True,True,False,False,False,True,True
+52268,Sedgwick,Sedgwick|75_-195,False,False,True,True,True,False,False,True,True
+53480,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,True
+53926,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,True,True,False,False,False,True,True
+53952,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,False,False
+53969,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,False,False
+53971,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,False
+54087,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,True
+54123,Central Kansas Uplift,Central Kansas Uplift|76_-198,True,False,True,True,False,False,False,True,True
+54418,Sedgwick,Sedgwick|75_-195,False,False,True,True,True,False,False,True,True
+54430,Sedgwick,Sedgwick|75_-195,False,False,True,True,False,True,False,True,True
+54466,Sedgwick,Sedgwick|75_-195,False,False,False,False,False,False,False,True,True
+54648,Sedgwick,Sedgwick|75_-195,False,False,True,True,True,False,False,True,True
+54658,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,True
+54785,Central Kansas Uplift,Central Kansas Uplift|76_-198,True,False,True,True,True,True,False,True,True
+55017,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,True
+55064,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,True,False,False,False,True,True
+55067,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,True,True,True,False,False,True,True
+55075,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,False
+56155,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,False,False,False,False,False,True,True
+56159,Central Kansas Uplift,Central Kansas Uplift|76_-198,False,False,True,True,False,False,False,True,True
+56200,Illinois,Illinois|75_-176,False,False,True,True,False,False,False,True,True
+56218,Illinois,Illinois|75_-176,False,False,True,True,False,False,False,True,True
+56226,Illinois,Illinois|75_-176,False,False,False,False,False,False,False,True,True
+56227,Illinois,Illinois|75_-176,False,False,False,False,False,False,False,False,True
+56252,Illinois,Illinois|75_-175,False,False,True,True,True,False,False,True,True
+56256,Illinois,Illinois|75_-175,False,False,False,False,False,False,False,False,True
+56271,Illinois,Illinois|75_-176,False,False,True,True,False,False,False,True,True
+56293,Illinois,Illinois|75_-176,False,False,True,True,False,False,False,True,True
+56304,Illinois,Illinois|75_-176,False,False,True,True,True,False,False,True,True
+56340,Illinois,Illinois|75_-176,True,False,True,True,True,False,True,False,True
+56417,Illinois,Illinois|75_-176,False,False,False,False,False,False,False,True,True
+56442,Illinois,Illinois|75_-176,False,False,True,True,False,False,False,True,True
+56463,Illinois,Illinois|75_-176,False,False,True,True,True,False,False,True,True
+56486,Illinois,Illinois|75_-176,False,False,False,False,False,False,False,True,False
+56492,Illinois,Illinois|75_-176,False,False,False,False,False,False,False,True,True
+56502,Illinois,Illinois|75_-176,False,False,True,True,False,True,False,True,True
+57456,Gulf Coast,Gulf Coast|61_-187,False,False,False,True,False,False,False,True,True
+57475,Gulf Coast,Gulf Coast|61_-187,False,False,True,True,False,False,False,True,True
+57577,Gulf Coast,Gulf Coast|61_-187,False,False,False,False,False,False,False,True,False
+57635,Gulf Coast,Gulf Coast|61_-187,False,False,False,False,False,False,False,True,False
+57767,Gulf Coast,Gulf Coast|61_-187,False,False,False,False,False,False,False,True,False
+59205,Gulf Coast,Gulf Coast|61_-187,False,False,False,False,False,False,False,True,True
+59224,Gulf Coast,Gulf Coast|61_-187,False,False,True,True,False,False,False,True,True
+59238,Gulf Coast,Gulf Coast|61_-187,False,False,False,False,False,False,False,True,True
+59600,Gulf Coast,Gulf Coast|61_-187,False,False,False,False,False,False,False,True,True
+60441,Gulf Coast,Gulf Coast|60_-185,False,False,False,False,False,False,False,True,True
+60627,Gulf Coast,Gulf Coast|58_-180,False,False,False,False,False,False,False,True,False
+61283,Gulf Coast,Gulf Coast|60_-185,False,False,True,True,True,False,False,True,True
+62166,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62175,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,False,True
+62206,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62207,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62322,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62365,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62371,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62387,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62402,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62422,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,True
+62440,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,True
+62441,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,False
+62443,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,False,False
+62446,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,False,False
+62447,Michigan,Michigan|88_-170,False,False,False,False,False,False,False,True,True
+62900,Gulf Coast,Gulf Coast|62_-183,True,False,True,True,True,False,False,True,True
+63756,Gulf Coast,Gulf Coast|62_-183,False,False,False,False,False,False,False,True,True
+64944,Williston,Williston|97_-211,False,False,False,False,False,False,False,True,True
+65124,Williston,Williston|97_-211,False,False,False,False,False,False,False,True,False
+65211,Williston,Williston|92_-209,False,False,True,True,False,False,False,True,True
+65224,Powder River,Powder River|91_-211,True,False,True,True,False,False,False,True,True
+67525,Denver,Denver|83_-207,False,False,True,True,True,False,False,False,True
+67621,Denver,Denver|83_-207,False,False,False,False,False,False,False,True,False
+68115,Permian,Permian|65_-207,False,False,False,False,False,False,False,True,False
+68130,Permian,Permian|66_-207,False,False,False,False,False,False,False,False,False
+68352,San Juan,San Juan|q147_-432,False,False,True,True,True,False,False,True,True
+68469,Permian,Permian|65_-207,False,False,False,False,False,False,False,True,True
+68680,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,True
+68826,Permian,Permian|66_-207,False,False,False,False,False,False,False,True,True
+68914,Permian,Permian|65_-207,False,False,True,True,True,False,False,True,True
+68918,Permian,Permian|68_-207,False,False,False,True,False,False,False,True,True
+69075,Permian,Permian|65_-207,True,False,False,False,False,False,False,True,True
+69083,Permian,Permian|65_-207,False,False,True,True,True,False,True,True,True
+69349,Permian,Permian|66_-207,False,False,False,False,False,False,False,True,False
+69409,Permian,Permian|66_-207,False,False,False,False,False,False,False,True,False
+69450,Permian,Permian|66_-207,False,False,False,False,False,False,False,True,False
+69464,Permian,Permian|66_-207,False,False,False,False,False,False,False,True,False
+69486,Permian,Permian|66_-207,False,False,False,False,False,False,False,True,False
+69493,Permian,Permian|66_-207,False,False,False,False,False,False,False,True,False
+69523,Permian,Permian|66_-207,False,False,False,False,False,False,False,True,False
+69688,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,False,False
+69705,Permian,Permian|65_-207,False,False,False,False,False,False,False,True,True
+69730,San Juan,San Juan|q147_-432,False,False,False,False,False,False,False,True,True
+69947,Permian,Permian|65_-207,True,False,True,True,True,False,False,False,True
+72488,Williston,Williston|96_-206,False,False,False,False,False,False,False,True,False
+73225,Williston,Williston|96_-206,True,False,True,True,False,False,False,True,True
+73938,Anadarko,Anadarko|71_-197,False,False,False,False,False,False,False,True,True
+74220,Anadarko,Anadarko|71_-197,False,False,True,True,False,False,False,False,True
+74837,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,True,True,False,False,False,True,True
+74847,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,True,True,False,False,False,True,True
+74858,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,True
+74959,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,True
+76045,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,True,False,False,False,True,True
+76088,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,True,False,False,False,True,True
+76094,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,True
+76111,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,True,True,False,False,False,True,True
+76112,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,False
+76143,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,True
+76164,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,False
+76254,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,True,True,True,False,False,True,True
+76277,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,True
+76568,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,True,True,False,False,False,True,True
+76609,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,True
+77731,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,True,True,True,False,False,True,True
+80153,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,True
+80271,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,False
+81035,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,False,False,False,False,False,True,True
+81043,Chautauqua Platform,Chautauqua Platform|70_-194,True,False,True,True,True,False,False,False,True
+81472,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,True,True,False,False,False,True,True
+82389,Chautauqua Platform,Chautauqua Platform|70_-194,False,False,True,True,True,False,False,True,True
+82613,Anadarko,Anadarko|71_-197,False,False,True,True,True,False,False,True,True
+84783,Permian,Permian|64_-201,True,False,True,True,False,False,False,True,True
+86422,Gulf Coast,Gulf Coast|55_-195,False,False,False,False,False,False,False,True,False
+87022,East Texas,East Texas|q129_-380,False,False,True,True,False,False,False,True,True
+87023,East Texas,East Texas|q129_-380,False,False,True,True,False,False,False,True,True
+87144,Gulf Coast,Gulf Coast|55_-196,True,False,True,True,True,False,False,True,True
+88498,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,False,True
+88507,Southern Oklahoma,Southern Oklahoma|67_-195,True,False,True,True,False,False,False,True,True
+88517,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,True,False
+88534,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,True,True,True,False,False,False,True
+88542,Southern Oklahoma,Southern Oklahoma|67_-195,True,False,True,True,True,True,False,True,True
+88556,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,False,False
+88576,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,True,False
+88578,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,True,True,False,False,False,True,True
+88593,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,True,True,True,True,False,True,True
+88601,Southern Oklahoma,Southern Oklahoma|67_-195,True,False,True,True,True,False,False,True,True
+88829,East Texas,East Texas|q129_-380,False,False,False,False,False,False,False,True,True
+88895,East Texas,East Texas|q129_-380,True,False,True,True,False,False,False,True,True
+89692,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,True,True,True,False,False,False,True
+90609,East Texas,East Texas|q129_-380,False,False,True,True,False,False,False,True,True
+90611,East Texas,East Texas|q129_-380,False,False,True,True,False,False,False,True,True
+90620,East Texas,East Texas|q129_-380,False,False,True,True,False,False,False,True,True
+90636,East Texas,East Texas|q129_-380,False,False,True,True,True,True,True,True,True
+90821,East Texas,East Texas|q129_-380,False,False,True,True,False,False,False,True,True
+91219,Gulf Coast,Gulf Coast|55_-195,False,False,True,True,False,False,False,True,True
+91220,Gulf Coast,Gulf Coast|55_-195,False,False,True,True,False,False,False,True,True
+91268,Gulf Coast,Gulf Coast|55_-195,False,False,False,False,False,False,False,True,True
+93038,East Texas,East Texas|q129_-380,False,False,True,True,True,True,False,True,True
+93183,East Texas,East Texas|q129_-380,False,False,True,True,True,False,False,True,True
+93192,East Texas,East Texas|q129_-380,True,False,True,True,True,False,False,True,True
+93193,East Texas,East Texas|q129_-380,False,False,True,True,True,False,False,True,True
+93344,East Texas,East Texas|q129_-380,False,False,False,True,False,False,False,True,True
+94485,East Texas,East Texas|q129_-380,False,False,True,True,True,True,False,True,True
+94507,East Texas,East Texas|q129_-380,True,False,True,True,False,True,False,True,True
+94514,East Texas,East Texas|q129_-380,False,False,True,True,False,True,False,True,True
+94516,Gulf Coast,Gulf Coast|60_-188,False,False,True,True,False,True,False,True,True
+94591,Permian,Permian|65_-205,False,False,False,False,False,False,False,True,False
+94701,Gulf Coast,Gulf Coast|59_-191,False,False,False,False,False,False,False,True,False
+94811,East Texas,East Texas|q129_-380,True,False,True,True,False,True,False,True,True
+94841,East Texas,East Texas|q129_-380,False,False,True,True,True,True,True,True,True
+94844,East Texas,East Texas|q129_-380,False,False,True,True,False,False,True,True,True
+94888,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,True,True
+94902,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,True,True,False,False,False,True,True
+96855,Permian,Permian|63_-205,False,False,False,False,False,False,False,False,False
+97881,East Texas,East Texas|q129_-380,True,False,True,True,True,False,False,True,True
+98973,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,True,True
+98979,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,True,True
+98993,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,True,True
+98995,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,True,False
+99004,Southern Oklahoma,Southern Oklahoma|67_-195,True,False,True,True,False,True,False,True,True
+99007,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,False,False,False,False,False,True,True
+99203,Southern Oklahoma,Southern Oklahoma|67_-195,False,False,True,True,True,False,False,True,True
+102353,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,False
+102405,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,True
+102421,Paradox,Paradox|74_-219,False,False,True,True,False,False,True,True,True
+102485,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,False
+102486,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,False,True
+102524,Paradox,Paradox|74_-219,True,False,True,True,False,False,False,True,True
+102606,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,False
+102631,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,False,False
+102654,Paradox,Paradox|74_-219,True,False,True,True,True,False,False,True,True
+102729,Paradox,Paradox|74_-219,False,False,True,True,True,False,False,True,True
+102731,Paradox,Paradox|74_-219,False,False,False,False,False,False,False,True,True
+102732,Paradox,Paradox|74_-219,True,False,True,True,False,True,False,True,True
+102788,Paradox,Paradox|74_-219,False,False,True,True,True,True,True,False,True
+102801,Paradox,Paradox|74_-219,False,False,True,True,False,False,False,True,True
+102802,Paradox,Paradox|74_-219,True,False,False,False,False,False,False,True,True
+103415,Denver,Denver|83_-209,False,False,False,False,False,False,False,True,True
+103769,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+103788,Big Horn,Big Horn|87_-218,False,False,False,True,False,False,False,True,True
+104166,Powder River,Powder River|88_-211,True,False,True,True,False,True,False,True,True
+104359,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+104568,Powder River,Powder River|88_-211,False,False,True,True,False,False,False,True,True
+105082,Powder River,Powder River|88_-211,True,False,True,True,False,False,False,True,True
+105084,Powder River,Powder River|88_-211,False,False,False,False,False,False,False,True,True
+105085,Powder River,Powder River|88_-211,True,False,True,True,True,True,False,False,True
+105329,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+105803,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+106125,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,False
+106623,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+106905,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+106929,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+107262,Wind River,Wind River|86_-218,False,False,True,True,True,False,False,True,True
+107263,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+107276,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+107312,Greater Green River,Greater Green River|83_-218,False,False,False,False,False,False,False,True,True
+108548,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+108735,Denver,Denver|82_-210,False,False,False,False,False,False,False,True,True
+108978,Powder River,Powder River|88_-211,False,False,False,False,False,False,False,False,True
+109180,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,False,False
+109183,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+109185,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,False,False
+109636,Powder River,Powder River|88_-211,False,False,False,False,False,False,False,True,True
+110231,Wind River,Wind River|86_-218,False,False,True,True,False,False,False,True,True
+110355,Powder River,Powder River|88_-211,False,False,True,True,False,False,False,True,True
+110740,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,False
+111265,Powder River,Powder River|88_-211,False,False,True,True,True,False,False,True,True
+111521,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,False
+111528,Wind River,Wind River|86_-218,False,False,True,True,True,False,False,True,True
+111725,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+112085,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+112170,Powder River,Powder River|88_-211,False,False,False,False,False,False,False,False,True
+112171,Powder River,Powder River|88_-211,False,False,False,False,False,False,False,True,False
+113142,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+113228,Big Horn,Big Horn|87_-218,True,False,True,True,False,False,False,True,True
+113229,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+113465,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False
+113690,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,False
+113694,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+113703,Wind River,Wind River|86_-218,False,False,True,True,False,True,True,True,True
+113704,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+113974,Wind River,Wind River|86_-218,False,False,False,False,False,False,False,True,True
+114414,Powder River,Powder River|88_-211,False,False,True,True,False,False,False,True,True
+114648,Big Horn,Big Horn|87_-218,False,False,False,False,False,False,False,True,False

@@ -1,0 +1,69 @@
+basin,reports,named_share,sources,sources_with_10_reports,largest_source_share,input_datasets,fields,counties,wells,big_enough,passes_rule
+Williston,10206,1.0,8,7,0.665,4,621,70,3428,True,False
+Gulf Coast,8633,1.0,11,7,0.982,5,1040,133,5218,True,True
+Greater Green River,8124,1.0,3,3,0.478,3,401,10,4971,True,False
+Permian,7900,1.0,5,5,0.897,5,904,54,4838,True,False
+Powder River,4873,1.0,5,4,0.721,5,599,14,3390,True,False
+Anadarko,3863,1.0,4,4,0.589,3,432,92,1611,True,False
+Chautauqua Platform,3795,1.0,2,1,0.998,2,566,28,2778,True,False
+Wind River,2985,1.0,3,3,0.678,3,199,2,1368,True,False
+Big Horn,2709,1.0,2,2,0.886,2,246,8,1682,True,False
+Central Kansas Uplift,2427,1.0,1,1,1.0,1,336,16,1229,True,False
+Illinois,1976,1.0,5,4,0.633,3,161,90,932,True,False
+Arkla,1671,1.0,1,1,1.0,1,174,24,953,True,False
+East Texas,1656,1.0,1,1,1.0,1,130,27,951,True,False
+Denver,1326,1.0,2,2,0.962,2,303,29,956,True,False
+San Juan,1271,1.0,3,3,0.6,3,94,7,875,True,False
+Southern Oklahoma,819,1.0,1,1,1.0,1,126,14,539,True,False
+Sedgwick,713,1.0,1,1,1.0,1,123,11,430,True,False
+Uinta,682,1.0,1,1,1.0,1,85,6,330,True,False
+Paradox,632,1.0,2,2,0.859,2,108,12,324,True,False
+Michigan,583,1.0,10,6,0.604,5,102,55,402,True,True
+Sweetgrass Arch,446,1.0,1,1,1.0,1,103,9,260,False,False
+Piceance,442,1.0,2,1,0.998,2,53,6,269,False,False
+Appalachian,357,1.0,28,9,0.199,6,43,80,259,False,False
+Nemaha Uplift,338,1.0,1,1,1.0,1,50,6,185,False,False
+San Joaquin,297,1.0,7,5,0.65,3,44,4,250,False,False
+Central Montana Uplift,278,1.0,1,1,1.0,1,79,10,168,False,False
+Laramie,275,1.0,3,2,0.829,3,34,2,135,False,False
+Palo Duro,268,1.0,2,2,0.951,2,51,24,174,False,False
+Amarillo Arch,240,1.0,1,1,1.0,1,11,5,122,False,False
+Arkoma,219,1.0,1,1,1.0,1,31,10,174,False,False
+Raton,178,1.0,3,2,0.854,3,3,4,157,False,False
+Bend Arch,159,1.0,1,1,1.0,1,65,14,111,False,False
+Cherokee,154,1.0,1,1,1.0,1,29,8,76,False,False
+Los Angeles,139,1.0,1,1,1.0,1,16,2,133,False,False
+Black Warrior,122,1.0,3,3,0.508,3,23,14,86,False,False
+Las Animas Arch,100,1.0,1,1,1.0,1,12,6,48,False,False
+Wyoming Thrust Belt,91,1.0,3,2,0.593,3,14,5,50,False,False
+Hannah,89,1.0,3,2,0.708,3,22,1,38,False,False
+Fort Worth,86,1.0,1,1,1.0,1,43,7,57,False,False
+Cook Inlet,75,1.0,1,1,1.0,1,8,1,19,False,False
+North Park,74,1.0,1,1,1.0,1,14,2,54,False,False
+Black Mesa,67,1.0,1,1,1.0,1,8,2,29,False,False
+Chadron Arch,67,1.0,1,1,1.0,1,14,14,44,False,False
+Ventura,61,1.0,2,1,0.951,2,24,3,47,False,False
+Salina,58,1.0,1,1,1.0,1,8,11,33,False,False
+South Florida,53,1.0,1,1,1.0,1,9,7,30,False,False
+Great Basin,50,1.0,1,1,1.0,1,11,12,29,False,False
+Forest City,47,1.0,1,1,1.0,1,10,15,17,False,False
+Llano Uplift,41,1.0,1,1,1.0,1,18,3,31,False,False
+Wasatch Plateau,38,1.0,2,1,0.895,2,10,8,24,False,False
+Ouachita Thrust,25,1.0,1,1,1.0,1,10,7,15,False,False
+Atlantic Coastal Plain,22,1.0,1,1,1.0,1,2,12,13,False,False
+Santa Maria,20,1.0,1,1,1.0,1,5,2,17,False,False
+Alaska North Slope,17,1.0,2,1,0.647,2,5,1,13,False,False
+Snake River,12,1.0,1,1,1.0,1,4,4,7,False,False
+Sierra Grande Uplift,8,1.0,1,0,1.0,1,1,2,4,False,False
+Sacramento,8,1.0,2,0,0.875,2,5,3,3,False,False
+Sioux Uplift,5,1.0,1,0,1.0,1,0,4,5,False,False
+Shirley,5,1.0,2,0,0.8,2,3,2,4,False,False
+Cuyama,5,1.0,1,0,1.0,1,2,2,4,False,False
+Bethel,4,1.0,1,0,1.0,1,1,1,2,False,False
+Salinas,4,1.0,1,0,1.0,1,2,1,4,False,False
+Basin and Range,3,1.0,1,0,1.0,1,1,1,2,False,False
+Southern Alaska,2,1.0,1,0,1.0,1,0,1,1,False,False
+Western Columbia,2,1.0,1,0,1.0,1,1,1,2,False,False
+Gulf of Alaska,2,1.0,1,0,1.0,1,1,1,1,False,False
+Copper River,1,1.0,1,0,1.0,1,1,1,1,False,False
+Puget Sound,1,1.0,1,0,1.0,1,0,1,1,False,False

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/usgs/
+data/cache/
+data/Shelton-2021/
+results/**/steps*/
+results/**/finished_*.json

@@ -1,0 +1,201 @@
+fold,IDUSGS,BASIN,block,main_guided,guided_250,guided_4000,uneven_caught,caught_reviewer90,caught_reviewer50,guided_cbe2,guided_cbe5,guided_cbe10,raw_right,raw_guided,wrong1_right,wrong1_guided,wrong5_right,wrong5_guided,all_right,forest_random,forest_guided,boosting_random,boosting_guided,network_random,network_guided
+5,4284,Illinois,Illinois|77_-179,False,False,False,True,True,True,False,False,False,False,False,True,False,True,False,True,False,False,True,True,False,False
+5,4604,Illinois,Illinois|78_-177,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,True,True
+5,4657,Illinois,Illinois|77_-176,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,True,True
+5,4945,Illinois,Illinois|75_-177,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,6000,Williston,Williston|97_-207,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,6151,Williston,Williston|93_-207,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,6453,Williston,Williston|97_-207,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,9386,Williston,Williston|95_-205,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,9433,Williston,Williston|95_-205,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,9465,Williston,Williston|95_-205,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,9486,Williston,Williston|95_-205,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,11422,Williston,Williston|97_-207,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,11895,Williston,Williston|97_-207,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,17855,Anadarko,Anadarko|70_-197,False,False,False,True,True,True,False,False,False,True,False,True,True,True,True,False,False,False,False,False,False,False
+5,17950,Anadarko,Anadarko|70_-197,False,False,False,True,True,True,False,False,False,False,False,True,False,True,False,False,False,False,False,False,False,False
+5,18929,Anadarko,Anadarko|70_-197,True,True,True,True,False,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,19210,Anadarko,Anadarko|70_-197,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,20588,Michigan,Michigan|88_-172,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,20693,Michigan,Michigan|88_-168,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,True,True
+5,20723,Michigan,Michigan|87_-171,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,20850,Michigan,Michigan|87_-171,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,20937,Michigan,Michigan|87_-169,False,False,False,False,False,True,False,False,False,True,True,True,False,True,False,True,False,False,True,True,True,True
+5,21002,Paradox,Paradox|76_-220,True,True,True,True,False,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,21014,Paradox,Paradox|76_-220,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,21479,Illinois,Illinois|77_-176,True,True,True,True,False,True,True,True,True,True,False,True,True,False,False,False,False,False,False,False,False,False
+5,22208,Wind River,Wind River|85_-216,True,True,True,True,True,True,False,True,True,True,False,True,True,True,True,False,False,False,False,False,False,False
+5,24708,Greater Green River,Greater Green River|82_-217,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,24783,Greater Green River,Greater Green River|83_-220,True,True,True,True,True,True,True,True,True,False,False,False,False,True,False,True,True,True,True,True,False,False
+5,24961,Big Horn,Big Horn|88_-216,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,27011,Powder River,Powder River|89_-210,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,27541,Wind River,Wind River|86_-217,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,True,True
+5,27580,Wind River,Wind River|86_-217,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,29781,Greater Green River,Greater Green River|84_-220,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,29936,Greater Green River,Greater Green River|84_-220,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,29986,Greater Green River,Greater Green River|84_-220,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,30126,Greater Green River,Greater Green River|84_-220,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,True,True,True,True,True,False,False
+5,31557,Greater Green River,Greater Green River|84_-220,False,False,False,True,False,True,False,False,False,True,True,True,False,True,False,False,False,False,False,False,False,False
+5,32828,Greater Green River,Greater Green River|82_-217,True,True,True,True,False,True,False,True,True,False,False,True,True,False,False,True,True,True,True,True,True,True
+5,33669,Greater Green River,Greater Green River|82_-217,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,34026,Greater Green River,Greater Green River|82_-221,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,36008,San Juan,San Juan|72_-216,False,False,False,False,False,False,False,False,False,False,False,True,False,True,False,False,False,False,False,False,False,False
+5,36129,San Juan,San Juan|72_-216,False,False,False,True,True,True,False,False,False,True,False,True,False,True,True,False,False,False,False,False,False,False
+5,37096,San Juan,San Juan|73_-215,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,False,False,False,False,False,False,False
+5,38900,San Juan,San Juan|72_-216,False,False,False,True,False,True,False,False,False,True,True,True,False,True,False,False,False,False,False,False,False,False
+5,39722,San Juan,San Juan|73_-215,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,40982,San Juan,San Juan|72_-216,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,41348,San Juan,San Juan|72_-216,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,49325,Paradox,Paradox|74_-218,False,False,False,True,True,True,False,False,False,False,False,True,False,True,False,False,False,False,False,False,False,False
+5,49343,Denver,Denver|79_-209,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,49433,Denver,Denver|79_-209,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,49703,Illinois,Illinois|77_-179,False,False,False,True,False,True,False,False,False,True,True,True,False,True,False,True,False,False,False,False,False,False
+5,50043,Illinois,Illinois|75_-177,True,True,True,True,False,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,50306,Illinois,Illinois|75_-177,False,False,False,True,True,True,False,False,False,True,True,True,False,True,False,True,False,False,False,False,False,False
+5,50320,Illinois,Illinois|75_-177,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,50388,Illinois,Illinois|75_-177,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,True,False,False
+5,50825,Sedgwick,Sedgwick|74_-196,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,50856,Sedgwick,Sedgwick|76_-194,True,True,True,True,True,True,True,True,True,False,False,True,True,True,False,False,False,False,False,False,False,False
+5,51335,Central Kansas Uplift,Central Kansas Uplift|78_-199,True,True,True,True,True,True,True,True,True,False,False,True,True,True,False,True,True,True,True,True,True,True
+5,51346,Central Kansas Uplift,Central Kansas Uplift|78_-199,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,51714,Sedgwick,Sedgwick|74_-198,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,51716,Sedgwick,Sedgwick|74_-198,True,True,True,True,True,True,False,True,True,False,False,False,False,True,True,False,False,False,False,False,False,False
+5,51783,Sedgwick,Sedgwick|74_-196,True,True,True,True,False,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,51785,Sedgwick,Sedgwick|74_-196,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,51787,Sedgwick,Sedgwick|74_-196,True,True,True,True,False,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,51789,Sedgwick,Sedgwick|74_-196,True,True,True,True,False,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,52179,Central Kansas Uplift,Central Kansas Uplift|78_-199,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,False,False,False,False,False,False,False
+5,53552,Central Kansas Uplift,Central Kansas Uplift|78_-199,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,False,False
+5,53561,Central Kansas Uplift,Central Kansas Uplift|78_-199,True,True,True,True,False,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,True
+5,53633,Central Kansas Uplift,Central Kansas Uplift|76_-199,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,True,True,True
+5,53683,Sedgwick,Sedgwick|74_-198,True,True,True,True,False,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,53847,Sedgwick,Sedgwick|74_-198,True,True,True,True,False,True,True,True,True,False,False,False,False,False,False,False,False,False,False,False,False,False
+5,54235,Central Kansas Uplift,Central Kansas Uplift|78_-199,True,False,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,True,True,True,False,False
+5,54276,Central Kansas Uplift,Central Kansas Uplift|77_-200,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,True,True,True
+5,54913,Central Kansas Uplift,Central Kansas Uplift|78_-199,False,False,False,False,False,False,False,False,False,True,True,True,False,True,False,True,False,False,True,True,False,True
+5,54992,Central Kansas Uplift,Central Kansas Uplift|78_-198,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,55842,Central Kansas Uplift,Central Kansas Uplift|77_-200,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,56129,Central Kansas Uplift,Central Kansas Uplift|78_-199,True,True,True,True,True,True,False,True,True,True,False,True,True,True,False,True,True,True,True,True,True,True
+5,56943,Gulf Coast,Gulf Coast|59_-182,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,57194,Arkla,Arkla|63_-183,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,57207,Arkla,Arkla|63_-183,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,57217,Arkla,Arkla|63_-183,False,False,False,True,True,True,False,False,False,True,False,True,False,True,True,False,False,False,False,False,False,False
+5,57291,Arkla,Arkla|63_-183,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,58388,Arkla,Arkla|63_-183,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,58491,Arkla,Arkla|64_-185,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,59082,Gulf Coast,Gulf Coast|59_-184,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False
+5,59907,Gulf Coast,Gulf Coast|59_-187,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,False,False
+5,60552,Gulf Coast,Gulf Coast|59_-184,True,True,True,True,False,True,True,True,True,True,False,True,True,False,False,True,True,True,True,True,False,False
+5,60753,Arkla,Arkla|64_-187,False,False,False,True,False,True,False,False,False,True,True,True,False,True,False,False,False,False,False,False,False,False
+5,60869,Arkla,Arkla|63_-188,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,60908,Arkla,Arkla|63_-188,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False,False,False,False,False,False
+5,61016,Arkla,Arkla|64_-187,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,61478,Arkla,Arkla|64_-187,False,False,False,True,True,True,False,False,False,True,True,True,False,True,False,False,False,False,False,False,False,False
+5,61676,Arkla,Arkla|64_-185,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,62002,Michigan,Michigan|87_-169,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,62088,Michigan,Michigan|87_-169,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,62183,Michigan,Michigan|87_-171,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,62340,Michigan,Michigan|90_-168,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,62432,Michigan,Michigan|87_-169,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,False,False
+5,62435,Michigan,Michigan|87_-169,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,True,True
+5,63612,Gulf Coast,Gulf Coast|62_-181,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,63627,Gulf Coast,Gulf Coast|62_-181,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,63681,Gulf Coast,Gulf Coast|62_-181,False,False,False,False,False,True,False,False,False,True,True,True,False,True,False,True,False,False,True,True,False,False
+5,67523,Denver,Denver|83_-208,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,67602,Denver,Denver|83_-208,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,67611,Denver,Denver|83_-208,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,67613,Denver,Denver|83_-208,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,True,True
+5,67617,Denver,Denver|83_-208,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,True,True
+5,67875,Denver,Denver|83_-208,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,67978,Denver,Denver|83_-208,False,False,False,False,False,False,False,False,False,True,False,True,False,True,True,False,False,False,False,False,False,False
+5,68080,Denver,Denver|83_-208,False,False,False,False,False,True,False,False,False,True,True,True,False,True,False,False,False,False,False,False,False,False
+5,68083,Denver,Denver|83_-208,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,68214,San Juan,San Juan|72_-218,False,False,False,True,False,True,False,False,False,True,True,True,False,True,False,False,False,False,False,False,False,False
+5,68217,San Juan,San Juan|72_-218,False,False,False,True,True,True,False,False,False,True,True,True,False,True,False,False,False,False,False,False,False,False
+5,68721,San Juan,San Juan|72_-218,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False,False,False,False,False
+5,68723,San Juan,San Juan|72_-218,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,72987,Williston,Williston|95_-205,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,73196,Williston,Williston|93_-206,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,73731,Williston,Williston|95_-207,True,True,True,True,False,True,True,True,True,False,False,True,True,True,True,True,True,True,True,True,True,True
+5,74252,Anadarko,Anadarko|73_-204,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,74291,Chautauqua Platform,Chautauqua Platform|70_-196,False,False,False,True,True,True,False,False,False,True,False,True,False,True,True,True,False,False,True,True,False,False
+5,74307,Chautauqua Platform,Chautauqua Platform|71_-195,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,75206,Chautauqua Platform,Chautauqua Platform|71_-195,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,75303,Anadarko,Anadarko|69_-197,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,75322,Anadarko,Anadarko|69_-197,False,False,True,True,True,True,False,False,False,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,75548,Chautauqua Platform,Chautauqua Platform|72_-195,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,75706,Southern Oklahoma,Southern Oklahoma|68_-197,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,True,False,True,False,False,True,True
+5,75864,Anadarko,Anadarko|73_-199,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,True,True,True,True,True,True,True
+5,76323,Chautauqua Platform,Chautauqua Platform|72_-195,True,True,True,True,False,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,76950,Chautauqua Platform,Chautauqua Platform|71_-195,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,76984,Chautauqua Platform,Chautauqua Platform|71_-195,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False
+5,77035,Southern Oklahoma,Southern Oklahoma|q137_-392,True,True,True,True,False,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,77331,Southern Oklahoma,Southern Oklahoma|68_-195,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,True,False,False,False
+5,77430,Southern Oklahoma,Southern Oklahoma|68_-195,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,True,True
+5,78047,Chautauqua Platform,Chautauqua Platform|69_-194,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,79049,Chautauqua Platform,Chautauqua Platform|71_-195,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False
+5,79123,Chautauqua Platform,Chautauqua Platform|71_-195,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False
+5,79585,Chautauqua Platform,Chautauqua Platform|70_-196,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,False,False
+5,79918,Southern Oklahoma,Southern Oklahoma|68_-197,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,80395,Chautauqua Platform,Chautauqua Platform|69_-194,True,True,True,True,False,True,True,True,True,True,False,True,True,True,True,True,True,True,True,True,False,False
+5,80606,Southern Oklahoma,Southern Oklahoma|q137_-392,True,True,True,True,False,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,80897,Southern Oklahoma,Southern Oklahoma|68_-195,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,81376,Chautauqua Platform,Chautauqua Platform|72_-195,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,82965,Anadarko,Anadarko|69_-197,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,83292,Permian,Permian|65_-203,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,83348,Permian,Permian|65_-203,True,True,True,True,True,True,True,True,True,False,False,True,True,False,False,True,True,True,True,True,False,True
+5,84084,Permian,Permian|66_-206,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False
+5,84474,Permian,Permian|65_-203,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,84959,Permian,Permian|63_-206,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,True,True,True,True,True,False,False
+5,85046,Permian,Permian|66_-206,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False
+5,85833,Permian,Permian|65_-206,False,False,False,True,True,True,False,False,False,False,False,True,False,True,True,True,False,False,True,True,False,False
+5,86523,East Texas,East Texas|66_-190,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False,False,False
+5,86623,East Texas,East Texas|65_-192,True,True,True,True,False,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False,False,False
+5,86692,East Texas,East Texas|62_-192,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,86898,Permian,Permian|65_-203,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,87828,East Texas,East Texas|62_-192,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,88006,Permian,Permian|65_-203,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,True,True,True,True,True,False,False
+5,89147,Gulf Coast,Gulf Coast|52_-197,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,89635,East Texas,East Texas|q128_-380,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,90147,East Texas,East Texas|65_-189,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,92240,East Texas,East Texas|62_-192,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,92636,East Texas,East Texas|65_-192,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,93552,Gulf Coast,Gulf Coast|58_-191,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,95986,Permian,Permian|66_-206,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,96698,Gulf Coast,Gulf Coast|57_-198,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,False,False,False,False,False,False
+5,96937,East Texas,East Texas|62_-192,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,97477,Permian,Permian|65_-203,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,98148,Gulf Coast,Gulf Coast|52_-197,True,True,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,True,True,True,False,False
+5,99309,East Texas,East Texas|62_-192,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,99743,Anadarko,Anadarko|71_-202,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,False,False
+5,100014,East Texas,East Texas|63_-192,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,False,False,False,False,False,False,False
+5,102344,Paradox,Paradox|76_-220,True,True,True,True,True,True,True,True,True,False,False,True,True,False,False,False,False,False,False,False,False,False
+5,103827,Big Horn,Big Horn|89_-217,True,False,True,True,True,True,True,True,True,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,103859,Big Horn,Big Horn|89_-217,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,104065,Wind River,Wind River|86_-217,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,104503,Big Horn,Big Horn|88_-216,True,False,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,104752,Big Horn,Big Horn|88_-216,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,104855,Powder River,Powder River|88_-212,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,True,True
+5,104892,Wind River,Wind River|85_-218,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,True,True
+5,105019,Wind River,Wind River|86_-217,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,False,False,False,False,False,False,False
+5,105235,Wind River,Wind River|86_-217,True,True,True,True,True,True,True,True,True,True,False,True,True,False,False,False,False,False,False,False,False,False
+5,105749,Greater Green River,Greater Green River|84_-220,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,True,True,True,True,True,False,False
+5,106837,Greater Green River,Greater Green River|85_-221,True,True,True,True,True,True,True,True,True,True,False,True,True,False,False,True,True,True,True,True,False,False
+5,108159,Big Horn,Big Horn|88_-216,False,False,False,False,False,False,False,False,False,True,True,True,False,True,False,True,False,False,False,False,False,False
+5,108768,Powder River,Powder River|85_-212,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+5,108899,Powder River,Powder River|87_-214,True,True,True,True,False,True,True,True,True,True,True,False,False,True,True,False,False,False,False,False,False,False
+5,109327,Big Horn,Big Horn|89_-217,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,110087,Powder River,Powder River|87_-214,True,True,True,True,True,True,True,True,True,False,False,False,False,True,True,False,False,False,False,False,False,False
+5,110136,Wind River,Wind River|85_-216,True,True,True,True,True,True,False,True,True,True,False,True,True,True,True,False,False,False,False,False,False,False
+5,110432,Wind River,Wind River|85_-218,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,110718,Big Horn,Big Horn|89_-217,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,110732,Powder River,Powder River|85_-212,True,False,False,True,True,True,True,True,True,True,True,True,True,True,True,True,True,False,True,True,False,False
+5,111183,Powder River,Powder River|85_-212,False,False,False,False,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,111251,Wind River,Wind River|86_-217,True,True,True,True,True,True,True,True,True,True,False,True,True,True,True,False,False,False,False,False,False,False
+5,112182,Big Horn,Big Horn|88_-216,True,True,True,True,True,True,True,True,True,True,False,True,True,True,False,False,False,False,False,False,False,False
+5,113019,Big Horn,Big Horn|89_-217,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,113061,Powder River,Powder River|88_-212,False,False,False,True,True,True,False,False,False,True,False,True,False,True,False,True,False,False,True,True,True,True
+5,113345,Wind River,Wind River|86_-217,True,True,True,True,True,True,True,True,True,False,False,True,True,True,True,False,False,False,False,False,False,False
+5,113409,Wind River,Wind River|85_-216,False,False,False,False,False,False,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,113503,Powder River,Powder River|85_-212,False,False,False,True,False,True,False,False,False,True,False,True,False,True,False,True,False,False,False,False,False,False
+5,114463,Greater Green River,Greater Green River|82_-217,True,True,True,True,True,True,True,True,True,True,False,False,False,True,True,True,True,True,True,True,False,False

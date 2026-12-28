@@ -1,0 +1,13 @@
+{
+ "genuine undecided, e30": 0.72,
+ "genuine undecided, e45": 0.63,
+ "genuine undecided, e63": 0.3675,
+ "genuine undecided, r10": 0.3175,
+ "genuine undecided, r15": 0.45,
+ "genuine undecided, r30": 0.69,
+ "balanced accuracy, all": 0.37978895330476947,
+ "balanced accuracy, culled test": 0.3793575821850707,
+ "balanced accuracy, culled train and test": 0.3792695786126047,
+ "balanced accuracy, published settings": 0.3253647723661747,
+ "accuracy, published settings": 0.4891713747645951
+}

@@ -1,0 +1,401 @@
+fold,seed,IDUSGS,BASIN,block,exactly_balanced,source,km,right,undecided_check,undecided_cutoff
+3,5,3595,Michigan,Michigan|85_-165,False,"(Husain, 1996)",53.76668720298026,False,False,True
+3,5,3610,Michigan,Michigan|85_-165,False,"(Weaver, 1994)",26.865453925203486,False,True,True
+3,5,3619,Michigan,Michigan|85_-165,False,"(Weaver, 1994)",26.865453925203486,False,True,True
+3,5,3631,Michigan,Michigan|85_-165,True,"(Weaver, 1994)",27.58311046922497,False,False,True
+3,5,3632,Michigan,Michigan|85_-165,False,"(Weaver, 1994)",27.58311046922497,False,True,True
+3,5,3633,Michigan,Michigan|85_-165,False,"(Weaver, 1994)",27.58311046922497,False,False,True
+3,5,3654,Michigan,Michigan|85_-165,False,"(Dollar, 1988)",39.49168000426421,True,False,False
+3,5,3660,Michigan,Michigan|85_-165,False,"(Dollar, 1988)",39.49168000426421,False,True,True
+3,5,4707,Illinois,Illinois|76_-177,True,"(Meents and others, 1952)",12.347544380621722,True,False,False
+3,5,4742,Illinois,Illinois|76_-177,True,"(Meents and others, 1952)",20.95957162082972,False,True,True
+3,5,4756,Illinois,Illinois|76_-177,False,"(Meents and others, 1952)",6.802320703432982,False,False,False
+3,5,4759,Illinois,Illinois|76_-177,True,"(Meents and others, 1952)",6.708432632051984,True,False,False
+3,5,5225,Williston,Williston|92_-208,True,"(North Dakota Oil and Gas Division, 2013)",45.327080963113666,True,True,True
+3,5,5404,Williston,Williston|97_-206,True,"(North Dakota Oil and Gas Division, 2013)",11.560820868999102,True,False,False
+3,5,5405,Williston,Williston|97_-206,True,"(North Dakota Oil and Gas Division, 2013)",11.560820868999102,True,False,False
+3,5,5547,Williston,Williston|97_-206,True,"(North Dakota Oil and Gas Division, 2013)",7.610248844664952,True,False,False
+3,5,6516,Williston,Williston|97_-209,False,"(North Dakota Oil and Gas Division, 2013)",6.432420764411886,True,False,False
+3,5,6651,Williston,Williston|94_-207,True,"(North Dakota Oil and Gas Division, 2013)",8.829511032155045,True,False,False
+3,5,6908,Williston,Williston|94_-207,False,"(North Dakota Oil and Gas Division, 2013)",7.023718304343992,True,False,False
+3,5,7208,Williston,Williston|93_-209,True,"(North Dakota Oil and Gas Division, 2013)",6.471188438759356,True,False,False
+3,5,10132,Williston,Williston|94_-207,False,"(North Dakota Oil and Gas Division, 2013)",26.499282903820454,False,False,False
+3,5,10238,Williston,Williston|92_-206,False,"(North Dakota Oil and Gas Division, 2013)",2.269145619405116,True,False,False
+3,5,11586,Williston,Williston|94_-207,False,"(North Dakota Oil and Gas Division, 2013)",11.464511802348953,True,False,False
+3,5,18521,Anadarko,Anadarko|71_-198,True,"(Cimarex Oil Company, 2013)",17.598460457753497,False,False,True
+3,5,18835,Anadarko,Anadarko|71_-198,True,"(Cimarex Oil Company, 2013)",19.115015541402784,False,True,True
+3,5,19180,Anadarko,Anadarko|71_-198,True,"(Cimarex Oil Company, 2013)",21.86087749523678,False,False,False
+3,5,19809,Anadarko,Anadarko|71_-198,True,"(Cimarex Oil Company, 2013)",19.63019927276755,False,True,True
+3,5,20685,Michigan,Michigan|84_-172,False,"(Vugrinovich, 2013)",33.62731463868659,True,False,False
+3,5,20686,Michigan,Michigan|84_-172,False,"(Vugrinovich, 2013)",33.62731463868659,True,True,True
+3,5,20690,Michigan,Michigan|85_-171,False,"(Vugrinovich, 2013)",40.35157207526572,True,True,True
+3,5,20691,Michigan,Michigan|85_-171,True,"(Vugrinovich, 2013)",42.70067788751073,True,False,False
+3,5,20848,Michigan,Michigan|85_-171,True,"(Vugrinovich, 2013)",29.880552082519355,True,False,False
+3,5,21026,Paradox,Paradox|74_-220,True,"(Hanshaw and Hill, 1969)",58.508375153769045,False,True,True
+3,5,21046,Paradox,Paradox|74_-220,False,"(Hanshaw and Hill, 1969)",50.72114541605444,True,False,False
+3,5,21057,Paradox,Paradox|78_-222,True,"(Hanshaw and Hill, 1969)",46.978595474473174,False,True,True
+3,5,21222,Illinois,Illinois|76_-175,False,"(Keller, 1983)",11.099471728891801,True,True,True
+3,5,21249,Illinois,Illinois|76_-175,True,"(Keller, 1983)",17.55189111210045,False,False,True
+3,5,21319,Illinois,Illinois|76_-175,True,"(Keller, 1983)",16.844355634104307,True,False,False
+3,5,21358,Illinois,Illinois|76_-175,False,"(Keller, 1983)",16.645269787675964,False,False,True
+3,5,21359,Illinois,Illinois|76_-175,False,"(Keller, 1983)",10.330715439366845,True,False,False
+3,5,21360,Illinois,Illinois|76_-175,False,"(Keller, 1983)",6.1658935493870946,True,True,True
+3,5,21443,Illinois,Illinois|77_-175,False,"(Keller, 1983)",16.978900416450646,False,True,True
+3,5,21448,Illinois,Illinois|76_-175,False,"(Keller, 1983)",28.866164969082213,False,True,True
+3,5,21456,Illinois,Illinois|76_-175,True,"(Keller, 1983)",13.283992698633364,True,True,False
+3,5,21461,Illinois,Illinois|77_-175,False,"(Keller, 1983)",18.172457301955816,False,False,False
+3,5,21524,Illinois,Illinois|76_-175,False,"(Keller, 1983)",28.98977969924839,False,False,False
+3,5,21725,Wind River,Wind River|86_-215,False,"(Billingsley, 2005)",23.22573110726551,False,False,True
+3,5,21790,Greater Green River,Greater Green River|80_-215,True,"(Billingsley, 2005)",20.63117199338007,False,False,False
+3,5,21801,Greater Green River,Greater Green River|82_-216,True,"(Billingsley, 2005)",22.377259367086197,False,True,True
+3,5,22811,Greater Green River,Greater Green River|84_-221,True,"(Billingsley, 2005)",9.834910374365782,False,True,True
+3,5,22924,Wind River,Wind River|86_-215,True,"(Billingsley, 2005)",3.2717749833413188,False,False,False
+3,5,22925,Wind River,Wind River|86_-215,True,"(Billingsley, 2005)",3.2717749833413188,False,False,False
+3,5,22927,Wind River,Wind River|86_-215,True,"(Billingsley, 2005)",3.2717749833413188,False,True,True
+3,5,23052,Wind River,Wind River|86_-215,False,"(Billingsley, 2005)",20.13143393479848,False,False,False
+3,5,23067,Wind River,Wind River|86_-215,False,"(Billingsley, 2005)",23.537401438876696,False,True,True
+3,5,23095,Greater Green River,Greater Green River|84_-221,True,"(Billingsley, 2005)",16.19874064035033,False,True,True
+3,5,23119,Greater Green River,Greater Green River|84_-221,True,"(Billingsley, 2005)",17.253250849789787,False,True,True
+3,5,25896,Greater Green River,Greater Green River|82_-216,False,"(WYOGC, 2013)",22.28796125613479,False,False,False
+3,5,26798,Powder River,Powder River|86_-212,False,"(WYOGC, 2013)",25.635851206700853,False,False,False
+3,5,27939,Big Horn,Big Horn|87_-216,False,"(WYOGC, 2013)",27.775760325438462,False,False,False
+3,5,28738,Greater Green River,Greater Green River|84_-221,True,"(WYOGC, 2013)",14.407396595960098,False,True,True
+3,5,28971,Wind River,Wind River|86_-215,False,"(WYOGC, 2013)",22.746914590836155,True,True,True
+3,5,29061,Big Horn,Big Horn|89_-216,False,"(WYOGC, 2013)",11.346044284376248,False,True,True
+3,5,29105,Wind River,Wind River|86_-215,False,"(WYOGC, 2013)",21.216650753253855,True,False,False
+3,5,29112,Wind River,Wind River|86_-215,True,"(WYOGC, 2013)",19.764969291275584,True,False,False
+3,5,29129,Wind River,Wind River|86_-215,False,"(WYOGC, 2013)",24.224337758737686,False,False,False
+3,5,29135,Wind River,Wind River|86_-215,True,"(WYOGC, 2013)",19.069610715613162,True,True,True
+3,5,29202,Wind River,Wind River|86_-215,False,"(WYOGC, 2013)",23.190054749741602,False,True,True
+3,5,29280,Powder River,Powder River|86_-209,False,"(WYOGC, 2013)",21.425037161476705,False,False,False
+3,5,29657,Greater Green River,Greater Green River|84_-221,True,"(WYOGC, 2013)",15.135608214588371,False,False,False
+3,5,35639,San Juan,San Juan|73_-218,True,"(Cather and others, 2003)",2.2958956518468328,False,True,True
+3,5,36311,Anadarko,Anadarko|77_-191,True,"(Rall and Wright, 1953)",13.089740286814061,False,True,True
+3,5,37592,San Juan,San Juan|q147_-431,True,"(Cather and others, 2003)",6.494216248898315,True,False,False
+3,5,38111,San Juan,San Juan|q147_-431,False,"(Cather and others, 2003)",4.902609772322647,True,False,True
+3,5,38414,San Juan,San Juan|q147_-431,True,"(Cather and others, 2003)",9.018009133099648,False,False,False
+3,5,38594,Permian,Permian|65_-209,False,"(Cather and others, 2003)",9.034042296332577,False,False,False
+3,5,39300,San Juan,San Juan|q147_-431,False,"(Cather and others, 2003)",8.256240401039236,False,True,True
+3,5,41373,Permian,Permian|65_-209,True,"(Cather and others, 2003)",10.181274982429487,True,False,False
+3,5,41928,Permian,Permian|65_-209,True,"(Cather and others, 2003)",10.91457557537411,True,True,True
+3,5,44003,Anadarko,Anadarko|76_-195,True,"(Rall and Wright, 1953)",17.80865223334772,False,False,False
+3,5,47219,Denver,Denver|80_-210,True,"(Breit, 2002)",23.497236254627712,False,True,True
+3,5,47543,Greater Green River,Greater Green River|80_-215,False,"(Breit, 2002)",35.364721234242225,False,False,True
+3,5,47792,Denver,Denver|80_-205,True,"(Breit, 2002)",49.09187540420776,False,False,True
+3,5,47937,Greater Green River,Greater Green River|80_-215,True,"(Breit, 2002)",22.947333007658994,False,True,True
+3,5,49741,Illinois,Illinois|76_-177,True,"(Breit, 2002)",0.0,False,False,False
+3,5,50116,Illinois,Illinois|76_-177,True,"(Breit, 2002)",19.210877452718403,False,True,True
+3,5,50221,Illinois,Illinois|76_-177,False,"(Breit, 2002)",0.0,True,False,False
+3,5,50524,Illinois,Illinois|76_-177,True,"(Breit, 2002)",7.571001687613806,False,True,False
+3,5,50530,Illinois,Illinois|76_-177,True,"(Breit, 2002)",0.0,True,True,False
+3,5,50613,Illinois,Illinois|82_-174,True,"(Breit, 2002)",24.93164423729345,True,True,True
+3,5,50833,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",10.583394977508677,True,True,False
+3,5,50917,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",18.094092832120154,False,True,True
+3,5,50962,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",22.95830501483247,False,True,True
+3,5,50965,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",26.617516522684323,False,True,True
+3,5,50994,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",2.5583355955403917,False,True,True
+3,5,51211,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,"(Breit, 2002)",11.16693872354273,True,False,False
+3,5,51221,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,"(Breit, 2002)",9.37217648956558,True,False,False
+3,5,51233,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",9.365059330332437,True,False,False
+3,5,51248,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",10.24672307568686,True,True,False
+3,5,51564,Sedgwick,Sedgwick|77_-195,True,"(Breit, 2002)",0.6815548726886891,True,True,True
+3,5,51712,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,"(Breit, 2002)",9.587463625511848,True,False,False
+3,5,52149,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",22.93576978559638,True,True,False
+3,5,52226,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,False
+3,5,52285,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,True
+3,5,52287,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,False
+3,5,52299,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,False
+3,5,52301,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,True
+3,5,52497,Sedgwick,Sedgwick|77_-197,False,"(Breit, 2002)",22.93576978559638,False,True,True
+3,5,52499,Sedgwick,Sedgwick|77_-197,True,"(Breit, 2002)",22.93576978559638,False,True,True
+3,5,52534,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,"(Breit, 2002)",22.93576978559638,True,True,False
+3,5,52795,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",22.93576978559638,False,False,False
+3,5,52799,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,"(Breit, 2002)",22.93576978559638,False,True,True
+3,5,52818,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",22.93576978559638,True,True,True
+3,5,52825,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",22.93576978559638,True,False,False
+3,5,52850,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,"(Breit, 2002)",0.0,True,True,False
+3,5,53144,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,True
+3,5,53146,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,True,True,True
+3,5,53155,Sedgwick,Sedgwick|74_-195,False,"(Breit, 2002)",0.0,False,True,False
+3,5,53156,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,False
+3,5,53159,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,True,True,True
+3,5,53200,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,False,False
+3,5,54484,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,False,False
+3,5,54698,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",3.0228050792525023,True,False,False
+3,5,54711,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",3.0228050792525023,True,False,False
+3,5,54713,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",3.0228050792525023,True,True,True
+3,5,54725,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",3.0228050792525023,True,True,True
+3,5,55119,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",3.0228050792525023,True,True,True
+3,5,55176,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,"(Breit, 2002)",3.0228050792525023,True,True,False
+3,5,55181,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,"(Breit, 2002)",8.42578167204253,True,True,True
+3,5,55739,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,False
+3,5,55742,Sedgwick,Sedgwick|74_-195,True,"(Breit, 2002)",0.0,False,True,True
+3,5,55835,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,"(Breit, 2002)",22.93576978559638,True,False,False
+3,5,56928,Gulf Coast,Gulf Coast|59_-183,False,"(Breit, 2002)",28.60843162293623,True,True,True
+3,5,57257,Arkla,Arkla|65_-187,True,"(Breit, 2002)",17.031854844427794,False,True,False
+3,5,57322,Arkla,Arkla|65_-187,True,"(Breit, 2002)",14.089353207844757,True,False,False
+3,5,57334,Arkla,Arkla|65_-187,True,"(Breit, 2002)",15.968340034157903,False,False,False
+3,5,57342,Arkla,Arkla|65_-187,True,"(Breit, 2002)",14.65715350103425,False,False,True
+3,5,57345,Arkla,Arkla|65_-187,True,"(Breit, 2002)",15.359815290454328,False,True,True
+3,5,57351,Arkla,Arkla|65_-187,True,"(Breit, 2002)",13.953301503460382,False,True,True
+3,5,57931,Arkla,Arkla|65_-187,True,"(Breit, 2002)",14.446229889116308,False,False,True
+3,5,57934,Arkla,Arkla|65_-187,True,"(Breit, 2002)",15.39009006807325,False,True,True
+3,5,57937,Arkla,Arkla|65_-187,True,"(Breit, 2002)",15.39009006807325,False,True,True
+3,5,57943,Arkla,Arkla|65_-187,True,"(Breit, 2002)",15.310331141603697,False,True,True
+3,5,57953,Arkla,Arkla|65_-187,True,"(Breit, 2002)",15.397700692239669,False,True,True
+3,5,57964,Arkla,Arkla|65_-187,True,"(Breit, 2002)",16.355930357502636,False,True,False
+3,5,58003,Gulf Coast,Gulf Coast|59_-183,True,"(Breit, 2002)",10.954043391564294,True,False,False
+3,5,58225,Arkla,Arkla|65_-186,False,"(Breit, 2002)",41.543660259085755,True,False,True
+3,5,59124,Arkla,Arkla|65_-187,True,"(Breit, 2002)",13.787637600675184,False,True,True
+3,5,59504,Arkla,Arkla|65_-187,True,"(Breit, 2002)",13.787637600675184,False,True,True
+3,5,59742,Gulf Coast,Gulf Coast|61_-183,False,"(Breit, 2002)",42.08750388724185,False,True,True
+3,5,59990,Arkla,Arkla|65_-187,False,"(Breit, 2002)",45.205624620957906,False,True,True
+3,5,60737,Gulf Coast,Gulf Coast|59_-186,False,"(Breit, 2002)",18.785719059727427,True,False,False
+3,5,60924,Arkla,Arkla|64_-188,True,"(Breit, 2002)",8.815691082364197,True,False,False
+3,5,60959,Arkla,Arkla|64_-188,True,"(Breit, 2002)",8.815691082364197,False,True,True
+3,5,61301,Arkla,Arkla|65_-187,True,"(Breit, 2002)",33.892323774487885,False,False,False
+3,5,61926,Arkla,Arkla|65_-187,False,"(Breit, 2002)",37.77819296651552,False,False,False
+3,5,61990,Arkla,Arkla|63_-184,False,"(Breit, 2002)",24.643479493391713,True,True,True
+3,5,62164,Michigan,Michigan|88_-171,True,"(Breit, 2002)",0.20824428208535017,True,False,False
+3,5,62249,Michigan,Michigan|89_-171,True,"(Breit, 2002)",42.47294601221771,False,True,True
+3,5,62261,Michigan,Michigan|88_-171,True,"(Breit, 2002)",36.60743095083766,True,True,False
+3,5,62263,Michigan,Michigan|88_-171,True,"(Breit, 2002)",36.60743095083766,True,True,True
+3,5,62265,Michigan,Michigan|88_-171,True,"(Breit, 2002)",36.60743095083766,True,True,True
+3,5,62270,Michigan,Michigan|88_-171,False,"(Breit, 2002)",36.60743095083766,True,True,False
+3,5,62350,Michigan,Michigan|89_-171,False,"(Breit, 2002)",40.75731562356241,True,False,False
+3,5,62426,Michigan,Michigan|88_-171,False,"(Breit, 2002)",8.921832161068911,True,True,False
+3,5,64431,Williston,Williston|95_-211,True,"(Breit, 2002)",15.756296764714888,False,True,False
+3,5,64582,Williston,Williston|97_-209,True,"(Breit, 2002)",13.331606251835705,True,False,False
+3,5,64616,Williston,Williston|97_-212,True,"(Breit, 2002)",37.21621269786675,False,False,False
+3,5,64623,Williston,Williston|97_-209,True,"(Breit, 2002)",15.589564156705103,True,False,False
+3,5,64795,Williston,Williston|97_-209,True,"(Breit, 2002)",9.70820013916145,False,True,False
+3,5,65798,Powder River,Powder River|91_-215,True,"(Breit, 2002)",40.321231178532834,False,True,True
+3,5,65801,Powder River,Powder River|91_-215,True,"(Breit, 2002)",35.542023147739,False,False,False
+3,5,65853,Williston,Williston|97_-212,True,"(Breit, 2002)",36.78171280850963,False,True,True
+3,5,67046,Williston,Williston|93_-209,True,"(Breit, 2002)",35.423527347593264,False,True,True
+3,5,67608,Denver,Denver|82_-208,True,"(Breit, 2002)",1.6969178988060123,False,False,False
+3,5,67623,Denver,Denver|82_-208,False,"(Breit, 2002)",2.338142652540575,False,True,True
+3,5,67642,Denver,Denver|84_-208,True,"(Breit, 2002)",21.476112738611274,True,True,True
+3,5,67645,Denver,Denver|84_-208,False,"(Breit, 2002)",27.11926027427046,False,False,True
+3,5,67677,Denver,Denver|82_-208,True,"(Breit, 2002)",13.748447571016033,False,False,False
+3,5,67692,Denver,Denver|82_-208,True,"(Breit, 2002)",15.771999920057324,True,False,False
+3,5,67701,Denver,Denver|82_-208,True,"(Breit, 2002)",3.1147110969354515,True,False,False
+3,5,67863,Denver,Denver|82_-208,True,"(Breit, 2002)",2.8534121495185043,True,True,True
+3,5,67871,Denver,Denver|82_-208,True,"(Breit, 2002)",1.1785136329194887,True,False,False
+3,5,67890,Denver,Denver|82_-208,True,"(Breit, 2002)",6.64586948717094,False,True,True
+3,5,67894,Denver,Denver|82_-208,True,"(Breit, 2002)",17.63124917693244,True,False,False
+3,5,67906,Denver,Denver|82_-208,True,"(Breit, 2002)",6.016804530319594,True,False,False
+3,5,67908,Denver,Denver|82_-208,True,"(Breit, 2002)",11.387002102976039,True,False,False
+3,5,67947,Denver,Denver|82_-208,True,"(Breit, 2002)",17.63124917693244,False,False,False
+3,5,67948,Denver,Denver|82_-208,True,"(Breit, 2002)",17.63124917693244,False,False,False
+3,5,67957,Denver,Denver|82_-208,True,"(Breit, 2002)",20.24778309275312,True,False,False
+3,5,67995,Denver,Denver|82_-208,True,"(Breit, 2002)",2.5618416178542214,False,True,True
+3,5,68027,Denver,Denver|82_-208,True,"(Breit, 2002)",10.24786523852321,True,False,False
+3,5,68039,Paradox,Paradox|74_-220,True,"(Breit, 2002)",54.55249461041662,False,True,True
+3,5,68164,San Juan,San Juan|73_-218,True,"(Breit, 2002)",7.316647509545107,False,True,True
+3,5,68209,San Juan,San Juan|73_-218,True,"(Breit, 2002)",6.64568422331561,False,False,True
+3,5,68212,San Juan,San Juan|73_-218,False,"(Breit, 2002)",6.957544737285591,False,True,True
+3,5,68222,San Juan,San Juan|71_-216,True,"(Breit, 2002)",34.041378013514255,False,False,False
+3,5,68295,San Juan,San Juan|73_-218,False,"(Breit, 2002)",8.732058938709772,True,False,True
+3,5,68349,San Juan,San Juan|73_-218,False,"(Breit, 2002)",8.448011115006825,False,True,True
+3,5,68359,San Juan,San Juan|73_-218,False,"(Breit, 2002)",10.445579665049925,True,False,False
+3,5,68482,San Juan,San Juan|73_-218,True,"(Breit, 2002)",6.64568422331561,False,True,True
+3,5,68600,San Juan,San Juan|71_-216,False,"(Breit, 2002)",26.209746837675205,False,True,True
+3,5,68601,San Juan,San Juan|71_-216,True,"(Breit, 2002)",24.426473093730827,False,True,True
+3,5,68693,San Juan,San Juan|73_-218,True,"(Breit, 2002)",10.077037795141058,False,True,True
+3,5,68710,San Juan,San Juan|73_-218,True,"(Breit, 2002)",6.30781052840015,False,True,True
+3,5,68990,San Juan,San Juan|71_-214,True,"(Breit, 2002)",71.40374146813421,False,True,True
+3,5,69321,Permian,Permian|67_-207,True,"(Breit, 2002)",14.12447640786452,True,False,False
+3,5,69680,San Juan,San Juan|73_-218,True,"(Breit, 2002)",10.47602398534306,False,True,False
+3,5,69707,San Juan,San Juan|71_-216,True,"(Breit, 2002)",53.17609438303114,False,False,False
+3,5,69709,San Juan,San Juan|71_-216,True,"(Breit, 2002)",51.22614234117664,False,False,False
+3,5,73054,Williston,Williston|97_-206,False,"(Breit, 2002)",5.159356126616537,True,True,True
+3,5,73371,Williston,Williston|93_-200,False,"(Breit, 2002)",62.57005378898669,False,True,True
+3,5,73811,Williston,Williston|97_-206,False,"(Breit, 2002)",1.7832477519644612,True,False,False
+3,5,74051,Anadarko,Anadarko|70_-200,True,"(Breit, 2002)",63.46174860271196,False,True,True
+3,5,74114,Anadarko,Anadarko|73_-197,False,"(Breit, 2002)",31.61173912207499,False,False,False
+3,5,74222,Anadarko,Anadarko|71_-198,True,"(Breit, 2002)",24.065861236239254,False,False,True
+3,5,74274,Chautauqua Platform,Chautauqua Platform|73_-195,False,"(Breit, 2002)",8.5648336852073,False,True,True
+3,5,75171,Chautauqua Platform,Chautauqua Platform|71_-196,True,"(Breit, 2002)",1.5177708487919042,True,True,False
+3,5,75363,Chautauqua Platform,Chautauqua Platform|71_-196,True,"(Breit, 2002)",4.633405565074003,True,True,True
+3,5,75374,Chautauqua Platform,Chautauqua Platform|71_-196,True,"(Breit, 2002)",4.301141895197993,False,True,True
+3,5,75466,Chautauqua Platform,Chautauqua Platform|71_-196,True,"(Breit, 2002)",13.80006892788226,False,False,False
+3,5,75557,Chautauqua Platform,Chautauqua Platform|71_-196,True,"(Breit, 2002)",13.415902031348496,False,False,False
+3,5,75693,Southern Oklahoma,Southern Oklahoma|68_-194,True,"(Breit, 2002)",16.71707961795075,False,False,False
+3,5,75842,Chautauqua Platform,Chautauqua Platform|73_-195,True,"(Breit, 2002)",13.957968857250938,False,True,True
+3,5,75848,Southern Oklahoma,Southern Oklahoma|68_-194,True,"(Breit, 2002)",18.01787839309459,False,True,True
+3,5,75852,Southern Oklahoma,Southern Oklahoma|q136_-391,False,"(Breit, 2002)",7.610812162353038,False,True,True
+3,5,75853,Southern Oklahoma,Southern Oklahoma|q136_-391,False,"(Breit, 2002)",8.915827410509136,False,False,False
+3,5,76293,Southern Oklahoma,Southern Oklahoma|68_-194,True,"(Breit, 2002)",8.04957184921175,False,True,True
+3,5,76296,Southern Oklahoma,Southern Oklahoma|68_-194,True,"(Breit, 2002)",24.14756422930513,False,True,True
+3,5,76954,Chautauqua Platform,Chautauqua Platform|71_-196,False,"(Breit, 2002)",14.43795270668578,True,False,False
+3,5,76975,Chautauqua Platform,Chautauqua Platform|71_-196,True,"(Breit, 2002)",14.43795270668578,False,True,True
+3,5,77622,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",7.098173440487532,False,True,True
+3,5,77679,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",8.949424339826551,True,False,False
+3,5,77681,Southern Oklahoma,Southern Oklahoma|q136_-391,False,"(Breit, 2002)",8.949424339826551,True,False,False
+3,5,77683,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",8.949424339826551,True,False,False
+3,5,77684,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",8.949424339826551,False,False,False
+3,5,77693,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",8.949424339826551,False,False,False
+3,5,77708,Southern Oklahoma,Southern Oklahoma|q136_-391,False,"(Breit, 2002)",8.949424339826551,False,False,True
+3,5,77712,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",8.949424339826551,False,True,True
+3,5,77845,Chautauqua Platform,Chautauqua Platform|71_-196,True,"(Breit, 2002)",14.43795270668578,True,False,False
+3,5,78993,Chautauqua Platform,Chautauqua Platform|69_-193,True,"(Breit, 2002)",20.93986636041601,True,True,True
+3,5,79327,Anadarko,Anadarko|70_-199,True,"(Breit, 2002)",45.713496792423044,True,True,True
+3,5,79328,Anadarko,Anadarko|70_-199,True,"(Breit, 2002)",45.713496792423044,True,True,True
+3,5,79382,Anadarko,Anadarko|70_-199,True,"(Breit, 2002)",45.713496792423044,False,False,True
+3,5,79490,Anadarko,Anadarko|70_-199,True,"(Breit, 2002)",45.713496792423044,False,True,True
+3,5,79706,Chautauqua Platform,Chautauqua Platform|73_-195,False,"(Breit, 2002)",9.124552955572215,True,False,False
+3,5,79774,Chautauqua Platform,Chautauqua Platform|73_-195,True,"(Breit, 2002)",9.59831949291402,False,False,False
+3,5,79926,Chautauqua Platform,Chautauqua Platform|73_-195,True,"(Breit, 2002)",18.395093769425955,True,True,True
+3,5,80119,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",8.949424339826551,True,True,True
+3,5,80149,Southern Oklahoma,Southern Oklahoma|68_-194,False,"(Breit, 2002)",27.229154372301466,False,False,False
+3,5,80200,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",8.949424339826551,False,True,True
+3,5,80206,Southern Oklahoma,Southern Oklahoma|q136_-391,True,"(Breit, 2002)",8.949424339826551,False,False,False
+3,5,80342,Southern Oklahoma,Southern Oklahoma|q136_-391,False,"(Breit, 2002)",8.949424339826551,False,True,True
+3,5,80472,Chautauqua Platform,Chautauqua Platform|73_-195,False,"(Breit, 2002)",9.59831949291402,True,False,False
+3,5,80602,Chautauqua Platform,Chautauqua Platform|73_-195,True,"(Breit, 2002)",8.424326167119832,True,False,False
+3,5,80686,Anadarko,Anadarko|73_-197,False,"(Breit, 2002)",34.855736913984195,False,False,False
+3,5,81142,Chautauqua Platform,Chautauqua Platform|73_-195,False,"(Breit, 2002)",9.59831949291402,False,True,True
+3,5,81318,Chautauqua Platform,Chautauqua Platform|73_-193,True,"(Breit, 2002)",7.577359268090685,True,True,False
+3,5,81616,Chautauqua Platform,Chautauqua Platform|73_-195,False,"(Breit, 2002)",20.97277532707855,False,True,True
+3,5,81621,Anadarko,Anadarko|71_-200,False,"(Breit, 2002)",21.88268509394511,False,False,True
+3,5,81669,Chautauqua Platform,Chautauqua Platform|73_-195,False,"(Breit, 2002)",18.968426065654953,False,True,True
+3,5,81939,Chautauqua Platform,Chautauqua Platform|73_-195,False,"(Breit, 2002)",12.027695262265443,True,True,True
+3,5,82791,Anadarko,Anadarko|73_-197,True,"(Breit, 2002)",33.22497433563868,False,True,False
+3,5,82970,Anadarko,Anadarko|73_-197,True,"(Breit, 2002)",33.22497433563868,False,False,False
+3,5,84910,Permian,Permian|64_-206,True,"(Breit, 2002)",6.1858434850554795,True,True,True
+3,5,85003,Permian,Permian|64_-206,True,"(Breit, 2002)",5.496772995169164,False,False,False
+3,5,85024,Permian,Permian|61_-204,True,"(Breit, 2002)",15.999352202611847,False,False,False
+3,5,85025,Permian,Permian|61_-204,True,"(Breit, 2002)",15.999352202611847,False,True,True
+3,5,85114,Permian,Permian|64_-206,True,"(Breit, 2002)",6.5458849598034465,False,True,False
+3,5,85530,Permian,Permian|66_-201,True,"(Breit, 2002)",1.068891024525319,False,True,True
+3,5,85705,Permian,Permian|66_-201,True,"(Breit, 2002)",10.92660396915898,False,True,True
+3,5,85782,Permian,Permian|64_-206,False,"(Breit, 2002)",10.209717214882197,True,True,False
+3,5,86331,Anadarko,Anadarko|72_-204,True,"(Breit, 2002)",23.119856840839333,False,False,False
+3,5,86540,East Texas,East Texas|65_-191,True,"(Breit, 2002)",20.629891843391388,False,True,True
+3,5,86605,Gulf Coast,Gulf Coast|54_-197,True,"(Breit, 2002)",5.022208431738455,True,False,False
+3,5,86836,Southern Oklahoma,Southern Oklahoma|67_-194,True,"(Breit, 2002)",60.47519993642959,False,True,True
+3,5,87652,Permian,Permian|64_-206,True,"(Breit, 2002)",13.783717891626956,False,True,True
+3,5,87723,Gulf Coast,Gulf Coast|54_-198,True,"(Breit, 2002)",42.601095732648744,True,False,False
+3,5,88194,Permian,Permian|64_-206,True,"(Breit, 2002)",5.325414538929775,True,True,True
+3,5,88375,East Texas,East Texas|65_-191,True,"(Breit, 2002)",14.789449182218698,False,False,False
+3,5,88378,East Texas,East Texas|65_-191,True,"(Breit, 2002)",13.186299063897382,False,True,True
+3,5,88610,Southern Oklahoma,Southern Oklahoma|67_-194,True,"(Breit, 2002)",63.47769144808812,False,True,True
+3,5,89024,Gulf Coast,Gulf Coast|54_-198,True,"(Breit, 2002)",38.078936376325046,True,True,False
+3,5,89138,Gulf Coast,Gulf Coast|53_-198,True,"(Breit, 2002)",0.0,True,False,False
+3,5,89583,Permian,Permian|66_-201,True,"(Breit, 2002)",20.614690942702524,False,True,True
+3,5,90182,East Texas,East Texas|65_-191,False,"(Breit, 2002)",13.186299063897382,False,True,True
+3,5,90186,East Texas,East Texas|65_-191,True,"(Breit, 2002)",7.9272754894910396,False,True,True
+3,5,90254,Gulf Coast,Gulf Coast|54_-198,False,"(Breit, 2002)",44.16371233039892,True,False,False
+3,5,90529,Permian,Permian|64_-206,True,"(Breit, 2002)",3.4834870715100896,True,True,False
+3,5,90774,Gulf Coast,Gulf Coast|54_-198,True,"(Breit, 2002)",38.99384039281896,False,False,False
+3,5,90782,Gulf Coast,Gulf Coast|54_-198,False,"(Breit, 2002)",38.99384039281896,False,False,False
+3,5,91182,Gulf Coast,Gulf Coast|60_-191,True,"(Breit, 2002)",13.863151733323633,True,False,False
+3,5,92307,Gulf Coast,Gulf Coast|54_-197,True,"(Breit, 2002)",0.0,True,False,False
+3,5,92656,East Texas,East Texas|65_-191,True,"(Breit, 2002)",15.541029978908714,False,False,False
+3,5,92703,Anadarko,Anadarko|72_-204,True,"(Breit, 2002)",29.825981973592636,True,False,False
+3,5,92726,Anadarko,Anadarko|72_-204,False,"(Breit, 2002)",29.825981973592636,False,True,True
+3,5,92743,East Texas,East Texas|65_-191,True,"(Breit, 2002)",0.0,False,False,False
+3,5,92835,East Texas,East Texas|65_-191,True,"(Breit, 2002)",0.0,False,False,False
+3,5,92836,East Texas,East Texas|65_-191,True,"(Breit, 2002)",0.0,False,True,True
+3,5,93099,Gulf Coast,Gulf Coast|60_-191,True,"(Breit, 2002)",13.863151733323633,True,False,False
+3,5,93988,Gulf Coast,Gulf Coast|54_-198,True,"(Breit, 2002)",38.52341546020625,True,False,False
+3,5,94403,East Texas,East Texas|65_-191,True,"(Breit, 2002)",13.186299063897382,False,True,True
+3,5,94725,Gulf Coast,Gulf Coast|54_-198,True,"(Breit, 2002)",42.601095732648744,False,True,True
+3,5,95973,Permian,Permian|66_-201,True,"(Breit, 2002)",4.925334946064678,True,True,True
+3,5,96117,Permian,Permian|64_-206,True,"(Breit, 2002)",18.059246317407503,False,True,True
+3,5,96191,Permian,Permian|66_-201,False,"(Breit, 2002)",10.854986790399673,False,True,True
+3,5,96494,Permian,Permian|66_-201,False,"(Breit, 2002)",7.458463270465763,True,True,True
+3,5,97151,Gulf Coast,Gulf Coast|54_-197,True,"(Breit, 2002)",7.10290921656901,True,False,False
+3,5,98075,Permian,Permian|64_-206,False,"(Breit, 2002)",0.0,True,False,False
+3,5,98384,Gulf Coast,Gulf Coast|53_-198,True,"(Breit, 2002)",0.0,True,False,False
+3,5,99679,Anadarko,Anadarko|72_-204,True,"(Breit, 2002)",33.97170366820059,False,True,True
+3,5,99773,Anadarko,Anadarko|72_-204,True,"(Breit, 2002)",29.825981973592636,False,True,True
+3,5,100018,Gulf Coast,Gulf Coast|55_-198,True,"(Breit, 2002)",29.77029436570153,False,False,True
+3,5,100059,Gulf Coast,Gulf Coast|59_-188,True,"(Breit, 2002)",27.833631195798397,True,False,False
+3,5,100060,Gulf Coast,Gulf Coast|59_-188,True,"(Breit, 2002)",27.833631195798397,False,True,False
+3,5,100434,East Texas,East Texas|65_-191,False,"(Breit, 2002)",7.340861870636774,True,True,True
+3,5,100441,East Texas,East Texas|65_-191,True,"(Breit, 2002)",7.9272754894910396,False,False,False
+3,5,100448,East Texas,East Texas|65_-191,True,"(Breit, 2002)",7.9272754894910396,False,True,True
+3,5,100582,East Texas,East Texas|65_-191,True,"(Breit, 2002)",6.162863127712534,False,False,False
+3,5,100609,East Texas,East Texas|65_-191,True,"(Breit, 2002)",7.9272754894910396,False,True,True
+3,5,100617,East Texas,East Texas|65_-191,True,"(Breit, 2002)",13.186299063897382,False,True,True
+3,5,100619,East Texas,East Texas|65_-191,True,"(Breit, 2002)",13.186299063897382,False,True,True
+3,5,100642,East Texas,East Texas|65_-191,False,"(Breit, 2002)",7.9272754894910396,True,True,True
+3,5,100658,East Texas,East Texas|65_-191,True,"(Breit, 2002)",7.9272754894910396,False,True,False
+3,5,100665,East Texas,East Texas|65_-191,True,"(Breit, 2002)",7.9272754894910396,False,True,False
+3,5,100674,East Texas,East Texas|65_-191,True,"(Breit, 2002)",7.9272754894910396,False,True,True
+3,5,102084,Paradox,Paradox|74_-220,True,"(Breit, 2002)",45.12774958700701,False,True,True
+3,5,102085,Paradox,Paradox|74_-220,True,"(Breit, 2002)",45.12774958700701,False,True,True
+3,5,102086,Paradox,Paradox|74_-220,True,"(Breit, 2002)",48.73580311078108,False,False,False
+3,5,102106,Paradox,Paradox|75_-226,True,"(Breit, 2002)",49.90921163700399,False,True,True
+3,5,102108,Paradox,Paradox|75_-226,False,"(Breit, 2002)",49.90921163700399,False,False,True
+3,5,102109,Paradox,Paradox|75_-226,True,"(Breit, 2002)",49.90921163700399,False,False,True
+3,5,102139,Paradox,Paradox|78_-222,True,"(Breit, 2002)",50.19022130468356,False,True,True
+3,5,102356,Paradox,Paradox|74_-220,False,"(Breit, 2002)",45.4369611449636,False,True,True
+3,5,102553,Paradox,Paradox|74_-220,True,"(Breit, 2002)",54.66755564162537,False,False,True
+3,5,102554,Paradox,Paradox|74_-220,True,"(Breit, 2002)",54.66755564162537,False,False,False
+3,5,102558,Paradox,Paradox|74_-220,True,"(Breit, 2002)",44.71671783204077,False,False,True
+3,5,102612,Paradox,Paradox|74_-220,True,"(Breit, 2002)",34.22868238688227,False,True,True
+3,5,102668,Paradox,Paradox|76_-219,True,"(Breit, 2002)",30.255045772315928,False,False,True
+3,5,102692,Paradox,Paradox|76_-219,True,"(Breit, 2002)",13.321946283604893,False,False,False
+3,5,102831,Paradox,Paradox|75_-223,True,"(Breit, 2002)",29.190601781511283,False,True,True
+3,5,102868,Paradox,Paradox|75_-226,False,"(Breit, 2002)",55.01197754755876,False,False,True
+3,5,103144,Paradox,Paradox|76_-219,False,"(Breit, 2002)",29.33656312541344,False,False,False
+3,5,103476,Powder River,Powder River|87_-213,True,"(Breit, 2002)",12.80524251070166,False,True,True
+3,5,103478,Powder River,Powder River|87_-213,True,"(Breit, 2002)",13.510146363000088,True,True,True
+3,5,103679,Powder River,Powder River|89_-212,True,"(Breit, 2002)",10.002355550416977,False,True,True
+3,5,104075,Wind River,Wind River|85_-215,True,"(Breit, 2002)",20.14981771197254,True,True,True
+3,5,104081,Wind River,Wind River|86_-215,True,"(Breit, 2002)",14.613653140046603,False,True,True
+3,5,104107,Wind River,Wind River|86_-215,True,"(Breit, 2002)",18.257411055870573,False,False,False
+3,5,104540,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",4.65932780090796,False,True,True
+3,5,104982,Wind River,Wind River|86_-215,False,"(Breit, 2002)",24.543708116999216,True,True,True
+3,5,105101,Big Horn,Big Horn|88_-217,True,"(Breit, 2002)",29.03168683768521,False,False,False
+3,5,105378,Powder River,Powder River|87_-213,True,"(Breit, 2002)",12.291043938131574,False,False,False
+3,5,105437,Greater Green River,Greater Green River|84_-221,False,"(Breit, 2002)",15.553675634182126,False,False,True
+3,5,105447,Greater Green River,Greater Green River|84_-221,True,"(Breit, 2002)",15.155593706201405,False,False,False
+3,5,105521,Powder River,Powder River|87_-213,True,"(Breit, 2002)",7.127097936369079,False,True,True
+3,5,105674,Greater Green River,Greater Green River|84_-221,True,"(Breit, 2002)",17.87285750082804,False,False,False
+3,5,105739,Greater Green River,Greater Green River|84_-221,False,"(Breit, 2002)",17.040961670995916,False,True,True
+3,5,106045,Greater Green River,Greater Green River|84_-217,True,"(Breit, 2002)",8.25643505944246,False,False,True
+3,5,106075,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",19.31680816939449,True,True,True
+3,5,106153,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",10.387332633637005,False,False,False
+3,5,106278,Wind River,Wind River|86_-215,True,"(Breit, 2002)",9.308728559090207,True,False,False
+3,5,106499,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",27.047804291531104,True,False,False
+3,5,106552,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",27.05466937649083,False,True,True
+3,5,106789,Greater Green River,Greater Green River|84_-221,True,"(Breit, 2002)",23.48710193712797,False,False,False
+3,5,107264,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",26.941376822096014,True,False,False
+3,5,107384,Big Horn,Big Horn|87_-216,False,"(Breit, 2002)",3.70547500456006,False,True,True
+3,5,107906,Greater Green River,Greater Green River|82_-216,True,"(Breit, 2002)",25.67831569931068,False,False,True
+3,5,108062,Denver,Denver|82_-211,True,"(Breit, 2002)",47.32530437615961,False,True,True
+3,5,108441,Powder River,Powder River|89_-212,True,"(Breit, 2002)",16.908590008518587,True,False,False
+3,5,108732,Big Horn,Big Horn|89_-219,True,"(Breit, 2002)",16.207735137522103,True,False,False
+3,5,108813,Big Horn,Big Horn|87_-216,False,"(Breit, 2002)",29.733640006364478,True,False,False
+3,5,108880,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",13.432505876681134,False,False,False
+3,5,108949,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",18.95332030858389,True,False,False
+3,5,109030,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",29.330574331845465,False,False,True
+3,5,109208,Big Horn,Big Horn|87_-216,False,"(Breit, 2002)",23.248550616827465,False,False,True
+3,5,109238,Wind River,Wind River|85_-215,True,"(Breit, 2002)",24.2227690821484,False,False,False
+3,5,109405,Powder River,Powder River|86_-209,True,"(Breit, 2002)",15.180864283066782,False,True,True
+3,5,109840,Powder River,Powder River|87_-213,True,"(Breit, 2002)",11.845026702830891,False,False,False
+3,5,109932,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",10.387332633637005,False,True,True
+3,5,109946,Greater Green River,Greater Green River|82_-216,False,"(Breit, 2002)",23.320565218517203,False,False,False
+3,5,110039,Powder River,Powder River|89_-212,True,"(Breit, 2002)",13.918937511973688,True,False,False
+3,5,110056,Powder River,Powder River|89_-212,True,"(Breit, 2002)",15.166160790363366,False,True,True
+3,5,110095,Powder River,Powder River|88_-213,True,"(Breit, 2002)",3.93635044431769,True,True,True
+3,5,110381,Powder River,Powder River|89_-212,False,"(Breit, 2002)",3.4200300216116863,False,True,True
+3,5,110710,Big Horn,Big Horn|89_-216,True,"(Breit, 2002)",2.2899259865481087,True,False,False
+3,5,111259,Powder River,Powder River|86_-212,True,"(Breit, 2002)",14.004006683676826,False,False,True
+3,5,111933,Wind River,Wind River|85_-213,True,"(Breit, 2002)",16.411516684791657,False,False,False
+3,5,112144,Powder River,Powder River|86_-209,True,"(Breit, 2002)",19.08354925956055,False,False,False
+3,5,112654,Big Horn,Big Horn|87_-216,False,"(Breit, 2002)",0.0,True,False,False
+3,5,113449,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",29.433010449450713,True,False,False
+3,5,113634,Big Horn,Big Horn|87_-216,True,"(Breit, 2002)",24.805215697067677,False,True,True
+3,5,113756,Wind River,Wind River|86_-215,True,"(Breit, 2002)",27.643714028377065,False,False,False
+3,5,113955,Wind River,Wind River|85_-215,True,"(Breit, 2002)",27.96323398293749,False,False,False
+3,5,114031,Powder River,Powder River|87_-213,True,"(Breit, 2002)",12.82876741171988,False,False,False
+3,5,114455,Greater Green River,Greater Green River|84_-221,True,"(Breit, 2002)",15.412920243248953,False,True,True
+3,5,114457,Greater Green River,Greater Green River|84_-221,True,"(Breit, 2002)",15.70871492477168,False,False,False
+3,5,114494,Greater Green River,Greater Green River|84_-221,True,"(Breit, 2002)",14.578813426009155,True,False,False
+3,5,114678,Powder River,Powder River|89_-212,True,"(Breit, 2002)",3.837785190282472,False,True,True
+3,5,114683,Powder River,Powder River|86_-214,True,"(Breit, 2002)",2.638341654269273,True,False,False

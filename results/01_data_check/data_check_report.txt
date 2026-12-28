@@ -1,0 +1,88 @@
+PAPER C - DATA CHECK
+============================================================
+
+1. FILTERS (rows left / removed)
+   113,135         0  All rows in version 3.0
+   112,611       524  Remove geothermal, injection, groundwater
+   112,611         0  Remove undefined well type
+   112,352       259  Remove time-series samples
+    72,822    39,530  Keep only reports with all six ions and TDS
+    72,822         0  Remove unconfirmed units
+    72,822         0  Set aside reports with a zero (second analysis)
+    72,179       643  Remove impossible values
+    72,178         1  Remove reports with no basin
+    71,899       279  Remove exact duplicates
+  Reports in near-duplicate groups (same ions to 3 figures): 647
+  Set aside because only K+Na together was reported: 7,205
+  Original units: mg/l 61,057, ppm 11,765
+
+2. SOURCES (OPEN 2)
+  Reports with REFERENCE filled: 100.0%   SOURCE filled: 37.3%   either: 100.0%
+  Different named sources: 76
+  Largest named source holds 71.2% of all reports: R: (Breit, 2002)
+  Basins with at least 500 reports: 20;  also with 10 sources: 2;  with 6 sources: 3
+
+                  basin  reports  named_share  sources  sources_with_10_reports  largest_source_share  input_datasets  fields  counties  wells  passes_rule
+              Williston    10206          1.0        8                        7                 0.665               4     621        70   3428        False
+             Gulf Coast     8633          1.0       11                        7                 0.982               5    1040       133   5218         True
+    Greater Green River     8124          1.0        3                        3                 0.478               3     401        10   4971        False
+                Permian     7900          1.0        5                        5                 0.897               5     904        54   4838        False
+           Powder River     4873          1.0        5                        4                 0.721               5     599        14   3390        False
+               Anadarko     3863          1.0        4                        4                 0.589               3     432        92   1611        False
+    Chautauqua Platform     3795          1.0        2                        1                 0.998               2     566        28   2778        False
+             Wind River     2985          1.0        3                        3                 0.678               3     199         2   1368        False
+               Big Horn     2709          1.0        2                        2                 0.886               2     246         8   1682        False
+  Central Kansas Uplift     2427          1.0        1                        1                 1.000               1     336        16   1229        False
+               Illinois     1976          1.0        5                        4                 0.633               3     161        90    932        False
+                  Arkla     1671          1.0        1                        1                 1.000               1     174        24    953        False
+             East Texas     1656          1.0        1                        1                 1.000               1     130        27    951        False
+                 Denver     1326          1.0        2                        2                 0.962               2     303        29    956        False
+               San Juan     1271          1.0        3                        3                 0.600               3      94         7    875        False
+      Southern Oklahoma      819          1.0        1                        1                 1.000               1     126        14    539        False
+               Sedgwick      713          1.0        1                        1                 1.000               1     123        11    430        False
+                  Uinta      682          1.0        1                        1                 1.000               1      85         6    330        False
+                Paradox      632          1.0        2                        2                 0.859               2     108        12    324        False
+               Michigan      583          1.0       10                        6                 0.604               5     102        55    402         True
+
+3. CHARGE BALANCE (basins kept by size)
+  Reports: 66,844   within +-5%: 92.4%   pass both standard checks: 90.3%
+
+4. CALCULATED SODIUM (OPEN 1)
+  Linked to the original digits in version 2.3: 99.1%
+  Cannot tell (coarse rounding or not linked): 15.0%
+  Estimate from the peak at zero (largest window result): 78.1%
+  Estimate from the rounding-aware test: 24.0%
+
+                    group                   balance               test  reports  observed  estimate
+  all basins kept by size                  six ions fixed window 0.05%    66844    0.4735    0.4437
+  all basins kept by size                  six ions  fixed window 0.1%    66844    0.5405    0.5083
+  all basins kept by size                  six ions fixed window 0.25%    66844    0.6201    0.5832
+  all basins kept by size                  six ions  fixed window 0.5%    66844    0.6856    0.6453
+  all basins kept by size six ions + K, Sr, Ba, CO3 fixed window 0.05%    66844    0.6131    0.5849
+  all basins kept by size six ions + K, Sr, Ba, CO3  fixed window 0.1%    66844    0.6918    0.6696
+  all basins kept by size six ions + K, Sr, Ba, CO3 fixed window 0.25%    66844    0.7628    0.7413
+  all basins kept by size six ions + K, Sr, Ba, CO3  fixed window 0.5%    66844    0.8055    0.7808
+  all basins kept by size                  six ions     rounding-aware    56850    0.2537    0.2400
+         reported in mg/L                  six ions fixed window 0.05%    56195    0.4637    0.4338
+         reported in mg/L                  six ions  fixed window 0.1%    56195    0.5264    0.4929
+         reported in mg/L                  six ions fixed window 0.25%    56195    0.6074    0.5690
+         reported in mg/L                  six ions  fixed window 0.5%    56195    0.6755    0.6336
+         reported in mg/L six ions + K, Sr, Ba, CO3 fixed window 0.05%    56195    0.5944    0.5657
+         reported in mg/L six ions + K, Sr, Ba, CO3  fixed window 0.1%    56195    0.6679    0.6445
+         reported in mg/L six ions + K, Sr, Ba, CO3 fixed window 0.25%    56195    0.7408    0.7172
+         reported in mg/L six ions + K, Sr, Ba, CO3  fixed window 0.5%    56195    0.7863    0.7585
+         reported in mg/L                  six ions     rounding-aware    48051    0.2151    0.2009
+       converted from ppm                  six ions fixed window 0.05%    10649    0.5250    0.4958
+       converted from ppm                  six ions  fixed window 0.1%    10649    0.6145    0.5898
+       converted from ppm                  six ions fixed window 0.25%    10649    0.6868    0.6582
+       converted from ppm                  six ions  fixed window 0.5%    10649    0.7388    0.7074
+       converted from ppm six ions + K, Sr, Ba, CO3 fixed window 0.05%    10649    0.7117    0.6859
+       converted from ppm six ions + K, Sr, Ba, CO3  fixed window 0.1%    10649    0.8180    0.8025
+       converted from ppm six ions + K, Sr, Ba, CO3 fixed window 0.25%    10649    0.8791    0.8685
+       converted from ppm six ions + K, Sr, Ba, CO3  fixed window 0.5%    10649    0.9069    0.8980
+       converted from ppm                  six ions     rounding-aware     8799    0.4647    0.4535
+
+5. NEW IN VERSION 3.0 (possible outside test): 106 reports from 5 datasets
+
+Files written to: results\01_data_check
+Send the text above, or data_check_report.txt, back to Claude.

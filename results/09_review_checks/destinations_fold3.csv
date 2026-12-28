@@ -1,0 +1,401 @@
+fold,BASIN,block,win,new_basin,km,nearest
+3,Michigan,Michigan|85_-165,False,Michigan,0.0,False
+3,Michigan,Michigan|85_-165,False,Michigan,0.0,False
+3,Michigan,Michigan|85_-165,False,Michigan,0.0,False
+3,Michigan,Michigan|85_-165,False,Michigan,0.0,False
+3,Illinois,Illinois|76_-177,True,Southern Oklahoma,858.9834949425805,False
+3,Illinois,Illinois|76_-177,True,Williston,1183.2064023901576,False
+3,Illinois,Illinois|76_-177,True,Gulf Coast,576.7558255362685,False
+3,Illinois,Illinois|76_-177,False,Illinois,0.0,False
+3,Illinois,Illinois|76_-177,False,Illinois,0.0,False
+3,Illinois,Illinois|76_-177,False,Illinois,0.0,False
+3,Williston,Williston|92_-208,False,Williston,0.0,False
+3,Williston,Williston|92_-208,True,Paradox,878.4312631697691,False
+3,Williston,Williston|97_-206,False,Williston,0.0,False
+3,Williston,Williston|97_-206,False,Williston,0.0,False
+3,Williston,Williston|97_-206,False,Williston,0.0,False
+3,Williston,Williston|97_-206,False,Williston,0.0,False
+3,Williston,Williston|97_-206,False,Williston,0.0,False
+3,Williston,Williston|97_-209,False,Williston,0.0,False
+3,Williston,Williston|94_-207,False,Williston,0.0,False
+3,Williston,Williston|94_-207,False,Williston,0.0,False
+3,Williston,Williston|93_-209,False,Williston,0.0,False
+3,Williston,Williston|93_-209,False,Williston,0.0,False
+3,Williston,Williston|97_-206,False,Williston,0.0,False
+3,Williston,Williston|92_-208,False,Williston,0.0,False
+3,Williston,Williston|92_-206,False,Williston,0.0,False
+3,Williston,Williston|94_-207,False,Williston,0.0,False
+3,Anadarko,Anadarko|71_-198,False,Anadarko,0.0,False
+3,Anadarko,Anadarko|71_-198,True,Gulf Coast,550.675373737141,False
+3,Anadarko,Anadarko|71_-198,False,Anadarko,0.0,False
+3,Anadarko,Anadarko|71_-198,True,Gulf Coast,553.1929180298106,False
+3,Anadarko,Anadarko|71_-198,True,Gulf Coast,552.3005495574063,False
+3,Michigan,Michigan|84_-172,False,Michigan,0.0,False
+3,Michigan,Michigan|84_-172,True,Chautauqua Platform,1022.4609246813341,False
+3,Michigan,Michigan|84_-172,False,Michigan,0.0,False
+3,Michigan,Michigan|85_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|85_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|88_-171,True,Arkla,1373.9081980558637,False
+3,Paradox,Paradox|78_-222,True,Permian,831.3016023643306,False
+3,Paradox,Paradox|76_-219,False,Paradox,0.0,False
+3,Paradox,Paradox|76_-219,True,Williston,822.4522550741555,False
+3,Paradox,Paradox|76_-219,True,Permian,655.1993379171954,False
+3,Paradox,Paradox|74_-220,False,Paradox,0.0,False
+3,Illinois,Illinois|76_-175,True,Sedgwick,825.4941223430465,False
+3,Illinois,Illinois|76_-175,False,Illinois,0.0,False
+3,Illinois,Illinois|76_-175,False,Illinois,0.0,False
+3,Illinois,Illinois|76_-175,True,Arkla,707.9205697542158,False
+3,Illinois,Illinois|76_-175,False,Illinois,0.0,False
+3,Illinois,Illinois|77_-175,True,Arkla,763.8245822474212,False
+3,Illinois,Illinois|76_-175,True,Permian,1172.0398141435235,False
+3,Greater Green River,Greater Green River|82_-216,True,Arkla,1519.6493367733992,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Wind River,Wind River|85_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Greater Green River,Greater Green River|82_-216,True,Denver,212.98854908322025,False
+3,Greater Green River,Greater Green River|82_-216,False,Greater Green River,0.0,False
+3,Greater Green River,Greater Green River|82_-216,False,Greater Green River,0.0,False
+3,Greater Green River,Greater Green River|82_-216,False,Greater Green River,0.0,False
+3,Powder River,Powder River|87_-213,True,Denver,199.0534741582609,False
+3,Powder River,Powder River|86_-212,True,Denver,115.61535130426716,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Greater Green River,Greater Green River|84_-221,True,Powder River,296.2272959738334,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-215,True,Greater Green River,94.83349765803585,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-215,True,Powder River,27.5697343365441,True
+3,Powder River,Powder River|86_-209,True,East Texas,1295.4231537492883,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Greater Green River,Greater Green River|84_-221,True,Wind River,117.86820477843582,True
+3,Greater Green River,Greater Green River|84_-221,True,Powder River,295.9167326581142,False
+3,Greater Green River,Greater Green River|84_-217,False,Greater Green River,0.0,False
+3,Big Horn,Big Horn|87_-216,True,Wind River,72.87734637947868,True
+3,Anadarko,Anadarko|77_-199,True,Central Kansas Uplift,0.9802884978224652,True
+3,San Juan,San Juan|q147_-431,False,San Juan,0.0,False
+3,San Juan,San Juan|q147_-431,False,San Juan,0.0,False
+3,San Juan,San Juan|q147_-431,True,East Texas,1137.962212417287,False
+3,San Juan,San Juan|q147_-431,False,San Juan,0.0,False
+3,San Juan,San Juan|q147_-431,False,San Juan,0.0,False
+3,Permian,Permian|65_-209,False,Permian,0.0,False
+3,Permian,Permian|65_-209,True,Paradox,629.0703304474329,False
+3,Denver,Denver|80_-210,True,East Texas,1110.0030936215626,False
+3,Denver,Denver|80_-210,True,Anadarko,273.8762548955345,False
+3,Denver,Denver|81_-209,False,Denver,0.0,False
+3,Denver,Denver|80_-210,True,Greater Green River,177.68634628434933,True
+3,Illinois,Illinois|78_-179,True,East Texas,780.6282167626596,False
+3,Illinois,Illinois|78_-179,True,Chautauqua Platform,619.5757615834751,False
+3,Illinois,Illinois|76_-177,False,Illinois,0.0,False
+3,Illinois,Illinois|76_-177,False,Illinois,0.0,False
+3,Illinois,Illinois|76_-177,True,Arkla,655.597158206775,False
+3,Illinois,Illinois|76_-177,True,Permian,1078.2101182265058,False
+3,Illinois,Illinois|76_-177,False,Illinois,0.0,False
+3,Illinois,Illinois|82_-174,True,Permian,1339.3050967202216,False
+3,Illinois,Illinois|76_-175,False,Illinois,0.0,False
+3,Illinois,Illinois|76_-175,False,Illinois,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Sedgwick,17.703132870911684,False
+3,Sedgwick,Sedgwick|74_-195,True,Chautauqua Platform,28.783553807311236,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Sedgwick,19.76191347034291,False
+3,Sedgwick,Sedgwick|77_-195,True,Southern Oklahoma,406.7201628739497,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Sedgwick,0.0,True
+3,Sedgwick,Sedgwick|74_-195,True,Illinois,611.9187707773033,False
+3,Sedgwick,Sedgwick|74_-195,False,Williston,801.5635227263602,False
+3,Sedgwick,Sedgwick|74_-195,True,Chautauqua Platform,35.52195145384646,False
+3,Sedgwick,Sedgwick|74_-195,True,Chautauqua Platform,35.52195145384646,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Sedgwick,0.0,True
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Anadarko,15.42506700635954,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Sedgwick,25.91918136350305,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Sedgwick,25.91918136350305,False
+3,Sedgwick,Sedgwick|74_-195,True,Chautauqua Platform,35.52195145384646,False
+3,Sedgwick,Sedgwick|74_-195,True,Chautauqua Platform,35.52195145384646,False
+3,Sedgwick,Sedgwick|74_-195,True,Anadarko,27.335186292452555,True
+3,Sedgwick,Sedgwick|74_-195,True,Chautauqua Platform,35.52195145384646,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Sedgwick,29.31913834866667,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Michigan,1000.0654952349423,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Anadarko,0.9134822723455196,True
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,True,Sedgwick,29.31913834866667,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Sedgwick,Sedgwick|74_-195,True,Permian,383.72703065806104,False
+3,Central Kansas Uplift,Central Kansas Uplift|77_-197,False,Central Kansas Uplift,0.0,False
+3,Gulf Coast,Gulf Coast|59_-183,False,Gulf Coast,0.0,False
+3,Arkla,Arkla|65_-186,True,Williston,1449.7867665411338,False
+3,Arkla,Arkla|65_-187,False,Arkla,0.0,False
+3,Arkla,Arkla|65_-187,False,Arkla,0.0,False
+3,Arkla,Arkla|65_-187,True,Gulf Coast,122.93182508162805,False
+3,Arkla,Arkla|65_-187,False,Arkla,0.0,False
+3,Arkla,Arkla|65_-187,False,Arkla,0.0,False
+3,Gulf Coast,Gulf Coast|59_-183,False,Gulf Coast,0.0,False
+3,Arkla,Arkla|65_-186,True,Chautauqua Platform,377.7431095916423,False
+3,Arkla,Arkla|65_-187,True,Williston,1395.9423759915853,False
+3,Arkla,Arkla|65_-186,False,Arkla,0.0,False
+3,Arkla,Arkla|65_-187,True,Gulf Coast,123.76420616771448,False
+3,Gulf Coast,Gulf Coast|59_-186,False,Gulf Coast,0.0,False
+3,Arkla,Arkla|64_-188,False,Arkla,0.0,False
+3,Arkla,Arkla|64_-188,True,Gulf Coast,121.41427907726813,False
+3,Arkla,Arkla|64_-188,False,Arkla,0.0,False
+3,Arkla,Arkla|64_-188,False,Arkla,0.0,False
+3,Arkla,Arkla|64_-188,False,Arkla,0.0,False
+3,Arkla,Arkla|64_-188,True,Southern Oklahoma,338.13561096132696,False
+3,Arkla,Arkla|64_-188,False,Arkla,0.0,False
+3,Arkla,Arkla|64_-188,True,Gulf Coast,112.76596810751428,False
+3,Arkla,Arkla|64_-188,True,Gulf Coast,112.76596810751428,False
+3,Arkla,Arkla|65_-187,False,Arkla,0.0,False
+3,Arkla,Arkla|64_-186,False,Arkla,0.0,False
+3,Arkla,Arkla|63_-184,True,Chautauqua Platform,500.5468851489295,False
+3,Arkla,Arkla|63_-184,True,Chautauqua Platform,500.2211695383138,False
+3,Arkla,Arkla|63_-184,True,Southern Oklahoma,489.6130615141344,False
+3,Michigan,Michigan|88_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|88_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|88_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|88_-171,True,Williston,1068.8221900093365,False
+3,Michigan,Michigan|88_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|88_-171,True,Chautauqua Platform,1208.6661134373353,False
+3,Michigan,Michigan|88_-171,True,Southern Oklahoma,1465.5254893801823,False
+3,Michigan,Michigan|88_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|88_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|88_-171,True,Arkla,1380.4631426464293,False
+3,Michigan,Michigan|88_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|85_-171,False,Michigan,0.0,False
+3,Michigan,Michigan|88_-171,True,Arkla,1358.2919603112944,False
+3,Williston,Williston|97_-209,False,Williston,0.0,False
+3,Williston,Williston|97_-209,False,Williston,0.0,False
+3,Big Horn,Big Horn|90_-218,False,Big Horn,0.0,False
+3,Williston,Williston|97_-209,False,Williston,0.0,False
+3,Powder River,Powder River|91_-215,True,Big Horn,113.64188278083127,False
+3,Big Horn,Big Horn|90_-218,False,Big Horn,0.0,False
+3,Denver,Denver|82_-208,True,Greater Green River,292.2127203908237,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,True,Greater Green River,286.21964133712055,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,Denver,Denver|82_-208,False,Denver,0.0,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,True,Permian,529.1340175606181,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,True,Permian,497.67788653938925,False
+3,San Juan,San Juan|73_-218,True,Permian,497.67788653938925,False
+3,San Juan,San Juan|73_-218,True,Wind River,581.8806630051955,False
+3,San Juan,San Juan|73_-218,True,Permian,497.0891268342479,False
+3,San Juan,San Juan|73_-218,True,Permian,497.0891268342479,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,False,San Juan,0.0,False
+3,San Juan,San Juan|73_-218,True,Central Kansas Uplift,768.8045872095039,False
+3,Permian,Permian|65_-209,True,Williston,1257.0159490851438,False
+3,Permian,Permian|67_-207,False,Permian,0.0,False
+3,San Juan,San Juan|69_-214,True,Denver,422.7944516565333,False
+3,Williston,Williston|97_-206,False,Williston,0.0,False
+3,Williston,Williston|97_-206,True,San Juan,1350.309452318022,False
+3,Williston,Williston|92_-208,False,Williston,0.0,False
+3,Williston,Williston|97_-206,False,Williston,0.0,False
+3,Chautauqua Platform,Chautauqua Platform|71_-196,True,Anadarko,19.06067337021994,True
+3,Chautauqua Platform,Chautauqua Platform|71_-196,True,Southern Oklahoma,75.92118689911297,False
+3,Chautauqua Platform,Chautauqua Platform|71_-196,True,Michigan,1087.2591033287306,False
+3,Chautauqua Platform,Chautauqua Platform|73_-193,False,Chautauqua Platform,0.0,False
+3,Chautauqua Platform,Chautauqua Platform|72_-196,True,Michigan,1082.4145376857446,False
+3,Chautauqua Platform,Chautauqua Platform|71_-196,False,Chautauqua Platform,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,True,Arkla,342.14904994875087,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,False,Southern Oklahoma,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,False,Southern Oklahoma,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,False,Southern Oklahoma,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,False,Southern Oklahoma,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,False,Southern Oklahoma,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,False,Southern Oklahoma,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,True,Arkla,338.5515454827356,False
+3,Chautauqua Platform,Chautauqua Platform|71_-196,False,Chautauqua Platform,0.0,False
+3,Chautauqua Platform,Chautauqua Platform|69_-193,True,Anadarko,73.54034056331653,False
+3,Chautauqua Platform,Chautauqua Platform|69_-193,True,Permian,274.912357788965,False
+3,Chautauqua Platform,Chautauqua Platform|73_-193,True,Gulf Coast,619.5956926303256,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,False,Chautauqua Platform,0.0,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,True,Southern Oklahoma,217.14060910261034,False
+3,Anadarko,Anadarko|70_-199,True,Denver,502.44211513022736,False
+3,Anadarko,Anadarko|70_-199,True,Gulf Coast,542.9715034924858,False
+3,Anadarko,Anadarko|70_-199,True,Denver,502.44211513022736,False
+3,Anadarko,Anadarko|70_-199,True,Gulf Coast,542.9715034924858,False
+3,Anadarko,Anadarko|70_-199,False,Anadarko,0.0,False
+3,Anadarko,Anadarko|70_-199,True,Denver,502.44211513022736,False
+3,Anadarko,Anadarko|70_-199,True,Sedgwick,203.86334273655154,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,True,Sedgwick,47.648439256583465,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,True,Sedgwick,40.01652420919068,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,True,Sedgwick,30.660524476812707,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,True,Central Kansas Uplift,385.1576831228555,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,False,Southern Oklahoma,0.0,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,False,Chautauqua Platform,0.0,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,False,Chautauqua Platform,0.0,False
+3,Anadarko,Anadarko|70_-199,True,Gulf Coast,542.9715034924858,False
+3,Anadarko,Anadarko|70_-199,True,Greater Green River,846.900827221967,False
+3,Chautauqua Platform,Chautauqua Platform|73_-193,True,Arkla,407.22893343373954,False
+3,Chautauqua Platform,Chautauqua Platform|73_-193,True,Southern Oklahoma,204.74838537155273,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,True,Central Kansas Uplift,385.1576831228555,False
+3,Southern Oklahoma,Southern Oklahoma|q136_-391,True,Arkla,340.38959084511606,False
+3,Chautauqua Platform,Chautauqua Platform|73_-193,False,Chautauqua Platform,0.0,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,False,Chautauqua Platform,0.0,False
+3,Chautauqua Platform,Chautauqua Platform|73_-195,True,Arkla,493.50673777633364,False
+3,Chautauqua Platform,Chautauqua Platform|73_-193,True,Southern Oklahoma,207.3269672919687,False
+3,Permian,Permian|64_-206,False,Permian,0.0,False
+3,Permian,Permian|64_-206,False,Permian,0.0,False
+3,Permian,Permian|64_-206,True,Central Kansas Uplift,695.7037518700544,False
+3,Permian,Permian|66_-201,True,Central Kansas Uplift,516.3902717147604,False
+3,Permian,Permian|64_-205,True,Anadarko,383.56904703530097,True
+3,Permian,Permian|64_-206,False,Permian,0.0,False
+3,Permian,Permian|64_-206,True,Central Kansas Uplift,693.2946213064666,False
+3,Anadarko,Anadarko|72_-204,True,Paradox,609.748470764412,False
+3,East Texas,East Texas|65_-191,True,Permian,410.29370986457747,False
+3,Gulf Coast,Gulf Coast|54_-197,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|53_-198,True,East Texas,555.179721542877,False
+3,Permian,Permian|66_-201,True,Sedgwick,440.69637286941963,False
+3,Gulf Coast,Gulf Coast|54_-198,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|54_-198,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|54_-198,False,Gulf Coast,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|67_-194,False,Southern Oklahoma,0.0,False
+3,Gulf Coast,Gulf Coast|54_-198,True,Arkla,707.8521803519079,False
+3,Gulf Coast,Gulf Coast|53_-198,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|54_-198,False,Gulf Coast,0.0,False
+3,Permian,Permian|64_-206,True,Illinois,1280.54428430401,False
+3,Gulf Coast,Gulf Coast|57_-190,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|60_-191,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|60_-191,False,Gulf Coast,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|67_-194,False,Southern Oklahoma,0.0,False
+3,Gulf Coast,Gulf Coast|54_-197,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|54_-197,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|54_-197,False,Gulf Coast,0.0,False
+3,East Texas,East Texas|65_-191,True,Permian,372.0792725609558,False
+3,Anadarko,Anadarko|72_-204,True,Chautauqua Platform,379.60344583415457,False
+3,Anadarko,Anadarko|72_-204,True,Permian,273.1813373292754,False
+3,Anadarko,Anadarko|72_-204,True,Chautauqua Platform,379.60344583415457,False
+3,Anadarko,Anadarko|72_-204,False,Anadarko,0.0,False
+3,Anadarko,Anadarko|72_-204,False,Anadarko,0.0,False
+3,Anadarko,Anadarko|72_-204,False,Anadarko,0.0,False
+3,Anadarko,Anadarko|72_-204,True,Illinois,1009.291728400233,False
+3,Gulf Coast,Gulf Coast|60_-191,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|54_-198,False,Gulf Coast,0.0,False
+3,Gulf Coast,Gulf Coast|54_-198,False,Gulf Coast,0.0,False
+3,Permian,Permian|64_-205,True,Illinois,1264.0096472130106,False
+3,Anadarko,Anadarko|72_-204,False,Anadarko,0.0,False
+3,Permian,Permian|64_-206,True,East Texas,579.4757775787643,False
+3,Permian,Permian|66_-201,False,Permian,0.0,False
+3,Permian,Permian|66_-201,True,Williston,1212.3190444302052,False
+3,Permian,Permian|66_-201,True,Chautauqua Platform,273.63363402257204,False
+3,Permian,Permian|64_-206,True,Central Kansas Uplift,692.5511179468139,False
+3,Gulf Coast,Gulf Coast|54_-197,False,Gulf Coast,0.0,False
+3,Permian,Permian|64_-206,False,Permian,0.0,False
+3,Permian,Permian|64_-206,False,Permian,0.0,False
+3,Gulf Coast,Gulf Coast|53_-198,False,Gulf Coast,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|67_-194,True,Chautauqua Platform,66.89319037587546,True
+3,Southern Oklahoma,Southern Oklahoma|67_-194,False,Southern Oklahoma,0.0,False
+3,Southern Oklahoma,Southern Oklahoma|67_-194,True,Michigan,1233.5285532314026,False
+3,Permian,Permian|64_-206,False,Permian,0.0,False
+3,Permian,Permian|64_-206,False,Permian,0.0,False
+3,East Texas,East Texas|65_-191,True,Anadarko,206.53511087434867,False
+3,Gulf Coast,Gulf Coast|59_-188,False,Gulf Coast,0.0,False
+3,East Texas,East Texas|65_-191,True,Permian,359.06458834627574,False
+3,East Texas,East Texas|65_-191,True,Arkla,145.02910315334967,False
+3,East Texas,East Texas|65_-191,True,Arkla,142.05463935902864,False
+3,East Texas,East Texas|65_-191,True,Permian,360.7363359119859,False
+3,East Texas,East Texas|65_-191,True,Arkla,142.05463935902864,False
+3,East Texas,East Texas|65_-191,True,Gulf Coast,195.29187594707415,False
+3,Paradox,Paradox|76_-219,False,Paradox,0.0,False
+3,Paradox,Paradox|78_-222,False,Paradox,0.0,False
+3,Paradox,Paradox|78_-222,False,Paradox,0.0,False
+3,Paradox,Paradox|76_-219,False,Paradox,0.0,False
+3,Paradox,Paradox|74_-220,True,Permian,616.0146501056339,False
+3,Paradox,Paradox|78_-222,True,Permian,831.5862778304752,False
+3,Paradox,Paradox|78_-222,True,Permian,831.5862778304752,False
+3,Paradox,Paradox|74_-220,True,Central Kansas Uplift,839.3530532784927,False
+3,Paradox,Paradox|74_-220,False,Paradox,0.0,False
+3,Paradox,Paradox|76_-219,False,Paradox,0.0,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Wind River,Wind River|85_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-214,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-214,True,Denver,191.96601424485345,False
+3,Wind River,Wind River|86_-215,True,Denver,211.3667195135096,False
+3,Powder River,Powder River|86_-209,True,San Juan,694.4384154737523,False
+3,Wind River,Wind River|86_-215,True,Greater Green River,89.87147562908542,False
+3,Wind River,Wind River|85_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-215,True,Greater Green River,103.49671932334209,False
+3,Powder River,Powder River|87_-213,True,Denver,186.53463266348433,False
+3,Greater Green River,Greater Green River|84_-221,True,Powder River,291.12080892074295,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Big Horn,Big Horn|87_-216,True,Wind River,25.17105296394263,True
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Big Horn,Big Horn|87_-216,True,Permian,1137.1504520316537,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Powder River,Powder River|86_-212,True,Greater Green River,180.54726315042933,False
+3,Wind River,Wind River|86_-215,False,Wind River,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Greater Green River,Greater Green River|84_-221,True,San Juan,580.3021323363254,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Powder River,Powder River|86_-209,True,East Texas,1320.5735268475787,False
+3,Denver,Denver|82_-211,True,Greater Green River,188.45190044373263,False
+3,Powder River,Powder River|89_-212,False,Powder River,0.0,False
+3,Powder River,Powder River|86_-212,False,Powder River,0.0,False
+3,Big Horn,Big Horn|87_-216,True,Powder River,65.23862562794652,False
+3,Big Horn,Big Horn|89_-219,False,Big Horn,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Big Horn,Big Horn|89_-219,False,Big Horn,0.0,False
+3,Powder River,Powder River|87_-213,True,Wind River,89.36732160375085,False
+3,Powder River,Powder River|87_-213,False,Powder River,0.0,False
+3,Powder River,Powder River|87_-213,False,Powder River,0.0,False
+3,Powder River,Powder River|86_-209,False,Powder River,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Powder River,Powder River|89_-212,False,Powder River,0.0,False
+3,Powder River,Powder River|88_-213,True,Denver,252.70220690730883,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Big Horn,Big Horn|89_-216,False,Big Horn,0.0,False
+3,Wind River,Wind River|85_-215,False,Wind River,0.0,False
+3,Powder River,Powder River|86_-209,False,Powder River,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Powder River,Powder River|89_-212,False,Powder River,0.0,False
+3,Greater Green River,Greater Green River|84_-221,False,Greater Green River,0.0,False
+3,Powder River,Powder River|87_-213,False,Powder River,0.0,False
+3,Wind River,Wind River|86_-214,True,San Juan,635.2822871410855,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Wind River,Wind River|85_-215,False,Wind River,0.0,False
+3,Big Horn,Big Horn|87_-216,False,Big Horn,0.0,False
+3,Powder River,Powder River|87_-213,True,Denver,189.18750390924077,False
+3,Wind River,Wind River|86_-215,True,Denver,221.54776351167675,False
+3,Big Horn,Big Horn|89_-219,False,Big Horn,0.0,False
+3,Greater Green River,Greater Green River|82_-216,False,Greater Green River,0.0,False
+3,Powder River,Powder River|86_-214,False,Powder River,0.0,False
+3,Powder River,Powder River|89_-212,False,Powder River,0.0,False
+3,Powder River,Powder River|89_-212,True,Greater Green River,332.7585157662916,False

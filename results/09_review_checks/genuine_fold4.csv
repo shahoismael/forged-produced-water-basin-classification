@@ -1,0 +1,401 @@
+fold,BASIN,block,right,undecided_check,undecided_cutoff,chance,undecided_chance
+4,Permian,Permian|63_-203,True,False,False,0.005,False
+4,Gulf Coast,Gulf Coast|58_-184,True,True,False,0.13,True
+4,Illinois,Illinois|76_-179,False,True,True,0.195,True
+4,Illinois,Illinois|76_-178,True,False,False,0.02,True
+4,Illinois,Illinois|77_-178,True,False,False,0.015,False
+4,Williston,Williston|97_-203,True,False,False,0.0,False
+4,Williston,Williston|95_-206,False,False,False,0.0,False
+4,Williston,Williston|95_-206,False,True,True,0.17,True
+4,Williston,Williston|95_-206,True,True,True,0.05,True
+4,Williston,Williston|95_-206,True,False,False,0.0,False
+4,Williston,Williston|95_-206,True,False,False,0.0,False
+4,Williston,Williston|97_-203,True,False,False,0.0,False
+4,Williston,Williston|97_-203,False,True,False,0.035,True
+4,Williston,Williston|97_-203,True,False,False,0.0,False
+4,Michigan,Michigan|85_-172,True,True,False,0.23,True
+4,Michigan,Michigan|89_-170,True,False,False,0.0,False
+4,Michigan,Michigan|85_-172,True,True,False,0.145,True
+4,Michigan,Michigan|88_-169,False,True,False,0.075,True
+4,Paradox,Paradox|76_-222,False,False,True,0.0,False
+4,Paradox,Paradox|75_-220,False,False,True,0.02,True
+4,Paradox,Paradox|78_-221,False,False,True,0.0,False
+4,Paradox,Paradox|78_-223,True,True,True,0.115,True
+4,Michigan,Michigan|89_-170,False,False,True,0.005,False
+4,Michigan,Michigan|89_-170,False,True,True,0.0,False
+4,Michigan,Michigan|89_-170,False,False,False,0.0,False
+4,Michigan,Michigan|89_-170,False,False,True,0.005,False
+4,Illinois,Illinois|78_-175,False,False,True,0.005,False
+4,Michigan,Michigan|83_-174,True,False,False,0.01,False
+4,Illinois,Illinois|78_-175,False,False,True,0.0,False
+4,Michigan,Michigan|83_-175,False,True,True,0.37,True
+4,Greater Green River,Greater Green River|83_-221,False,False,False,0.0,False
+4,Greater Green River,Greater Green River|83_-221,False,False,True,0.0,False
+4,Wind River,Wind River|85_-214,False,True,True,0.015,False
+4,Greater Green River,Greater Green River|82_-218,True,True,False,0.03,True
+4,Greater Green River,Greater Green River|82_-218,True,False,False,0.0,False
+4,Greater Green River,Greater Green River|82_-218,False,False,True,0.0,False
+4,Greater Green River,Greater Green River|83_-221,True,False,False,0.0,False
+4,Powder River,Powder River|85_-213,False,False,False,0.0,False
+4,Powder River,Powder River|86_-210,False,False,False,0.0,False
+4,Powder River,Powder River|86_-211,False,True,True,0.31,True
+4,Powder River,Powder River|88_-210,False,False,True,0.0,False
+4,Powder River,Powder River|88_-210,False,False,True,0.0,False
+4,Big Horn,Big Horn|87_-217,False,False,False,0.0,False
+4,Big Horn,Big Horn|87_-217,True,True,True,0.325,True
+4,Big Horn,Big Horn|87_-217,True,False,True,0.02,True
+4,Big Horn,Big Horn|87_-217,False,False,False,0.0,False
+4,Big Horn,Big Horn|87_-217,True,False,False,0.0,False
+4,Greater Green River,Greater Green River|83_-221,True,False,False,0.0,False
+4,Greater Green River,Greater Green River|83_-221,True,False,True,0.0,False
+4,Greater Green River,Greater Green River|83_-221,False,False,True,0.0,False
+4,Greater Green River,Greater Green River|83_-221,False,True,True,0.22,True
+4,Greater Green River,Greater Green River|83_-221,True,True,True,0.065,True
+4,Big Horn,Big Horn|88_-219,True,False,False,0.0,False
+4,Greater Green River,Greater Green River|83_-221,True,False,False,0.0,False
+4,Greater Green River,Greater Green River|83_-221,False,False,False,0.0,False
+4,Greater Green River,Greater Green River|82_-218,True,True,False,0.03,True
+4,Greater Green River,Greater Green River|83_-221,True,False,False,0.0,False
+4,Greater Green River,Greater Green River|83_-221,True,False,False,0.0,False
+4,Greater Green River,Greater Green River|83_-221,True,False,False,0.0,False
+4,Anadarko,Anadarko|75_-193,False,False,False,0.0,False
+4,San Juan,San Juan|72_-215,False,False,False,0.0,False
+4,San Juan,San Juan|q146_-432,False,False,False,0.0,False
+4,San Juan,San Juan|q146_-432,False,False,False,0.0,False
+4,San Juan,San Juan|q146_-432,False,False,False,0.0,False
+4,San Juan,San Juan|q146_-432,False,True,True,0.04,True
+4,San Juan,San Juan|q146_-432,False,False,False,0.0,False
+4,San Juan,San Juan|72_-215,False,True,True,0.015,False
+4,San Juan,San Juan|73_-214,False,True,True,0.115,True
+4,Permian,Permian|64_-209,False,True,True,0.375,True
+4,Anadarko,Anadarko|75_-198,False,True,True,0.545,True
+4,Arkla,Arkla|66_-186,False,False,False,0.005,False
+4,Arkla,Arkla|66_-186,False,True,True,0.015,False
+4,Arkla,Arkla|66_-186,True,True,True,0.24,True
+4,Arkla,Arkla|66_-186,False,True,False,0.065,True
+4,Arkla,Arkla|66_-186,False,False,False,0.045,True
+4,Arkla,Arkla|66_-186,False,True,True,0.635,True
+4,Arkla,Arkla|66_-186,False,True,True,0.675,True
+4,Arkla,Arkla|66_-186,False,True,True,0.425,True
+4,Arkla,Arkla|66_-186,False,True,True,0.255,True
+4,Greater Green River,Greater Green River|81_-216,False,True,True,0.3,True
+4,Denver,Denver|78_-209,False,True,True,0.095,True
+4,Denver,Denver|79_-208,False,True,True,0.33,True
+4,Denver,Denver|80_-206,False,True,True,0.24,True
+4,Denver,Denver|80_-207,False,True,True,0.17,True
+4,Greater Green River,Greater Green River|81_-218,False,False,False,0.0,False
+4,Denver,Denver|79_-208,True,False,False,0.0,False
+4,Denver,Denver|79_-208,True,True,True,0.025,True
+4,Denver,Denver|79_-208,True,True,True,0.245,True
+4,Denver,Denver|79_-208,False,True,True,0.06,True
+4,Illinois,Illinois|76_-178,True,False,False,0.005,False
+4,Illinois,Illinois|77_-178,True,False,False,0.035,True
+4,Illinois,Illinois|77_-178,True,False,False,0.005,False
+4,Illinois,Illinois|76_-179,False,True,True,0.86,True
+4,Illinois,Illinois|76_-178,True,True,False,0.015,False
+4,Illinois,Illinois|76_-178,False,True,True,0.285,True
+4,Illinois,Illinois|76_-178,True,False,False,0.0,False
+4,Illinois,Illinois|76_-179,True,True,False,0.09,True
+4,Illinois,Illinois|76_-179,True,False,False,0.0,False
+4,Illinois,Illinois|76_-179,True,False,False,0.0,False
+4,Illinois,Illinois|77_-178,True,False,False,0.0,False
+4,Illinois,Illinois|76_-179,True,False,False,0.0,False
+4,Illinois,Illinois|76_-178,True,False,False,0.015,False
+4,Illinois,Illinois|76_-178,True,True,False,0.1,True
+4,Illinois,Illinois|76_-178,False,True,True,0.185,True
+4,Illinois,Illinois|76_-179,True,True,False,0.06,True
+4,Sedgwick,Sedgwick|76_-195,False,True,True,0.545,True
+4,Sedgwick,Sedgwick|76_-195,False,False,False,0.0,False
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,False,False,0.0,False
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,False,False,0.0,False
+4,Sedgwick,Sedgwick|76_-195,False,True,False,0.045,True
+4,Sedgwick,Sedgwick|75_-196,False,True,True,0.36,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,True,True,0.445,True
+4,Anadarko,Anadarko|74_-202,False,True,True,0.535,True
+4,Anadarko,Anadarko|75_-203,False,False,False,0.015,False
+4,Sedgwick,Sedgwick|74_-197,False,False,False,0.01,False
+4,Sedgwick,Sedgwick|76_-195,False,True,False,0.075,True
+4,Sedgwick,Sedgwick|76_-195,False,True,True,0.245,True
+4,Sedgwick,Sedgwick|76_-195,True,False,False,0.03,True
+4,Sedgwick,Sedgwick|76_-195,False,True,True,0.245,True
+4,Sedgwick,Sedgwick|76_-195,True,True,True,0.565,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,True,True,0.22,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,True,True,0.59,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,False,False,0.0,False
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,True,True,0.22,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,True,False,0.01,False
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,False,False,0.0,False
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,True,True,0.115,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,False,False,0.045,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,False,False,0.0,False
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,False,False,0.03,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,True,False,0.02,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,True,True,0.42,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,False,False,0.0,False
+4,Sedgwick,Sedgwick|74_-197,False,True,True,0.53,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,True,False,0.12,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,True,False,0.18,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,False,True,True,0.745,True
+4,Central Kansas Uplift,Central Kansas Uplift|77_-199,True,False,False,0.0,False
+4,Central Kansas Uplift,Central Kansas Uplift|78_-200,True,False,False,0.01,False
+4,Sedgwick,Sedgwick|76_-195,False,False,False,0.0,False
+4,Sedgwick,Sedgwick|76_-195,True,True,False,0.125,True
+4,Sedgwick,Sedgwick|76_-195,True,False,True,0.0,False
+4,Sedgwick,Sedgwick|76_-195,True,True,True,0.45,True
+4,Sedgwick,Sedgwick|76_-195,False,True,True,0.34,True
+4,Sedgwick,Sedgwick|76_-195,False,False,False,0.0,False
+4,Sedgwick,Sedgwick|76_-195,False,True,True,0.025,True
+4,Sedgwick,Sedgwick|75_-196,False,True,True,0.47,True
+4,Anadarko,Anadarko|75_-203,False,True,True,0.315,True
+4,Anadarko,Anadarko|74_-202,False,True,True,0.25,True
+4,Sedgwick,Sedgwick|74_-197,False,False,False,0.005,False
+4,Sedgwick,Sedgwick|74_-197,False,False,False,0.025,True
+4,Anadarko,Anadarko|76_-200,False,False,False,0.0,False
+4,Gulf Coast,Gulf Coast|60_-183,True,False,False,0.0,False
+4,Arkla,Arkla|65_-188,False,True,True,0.07,True
+4,Arkla,Arkla|62_-184,False,False,False,0.0,False
+4,Arkla,Arkla|64_-183,False,True,True,0.26,True
+4,Arkla,Arkla|62_-184,False,True,True,0.59,True
+4,Arkla,Arkla|62_-184,False,True,False,0.045,True
+4,Arkla,Arkla|65_-188,False,True,False,0.045,True
+4,Gulf Coast,Gulf Coast|60_-183,False,True,True,0.02,True
+4,Gulf Coast,Gulf Coast|58_-179,True,True,True,0.08,True
+4,Gulf Coast,Gulf Coast|60_-183,False,True,True,0.395,True
+4,Arkla,Arkla|62_-184,False,False,False,0.0,False
+4,Arkla,Arkla|65_-188,False,False,False,0.0,False
+4,Arkla,Arkla|64_-183,False,True,True,0.32,True
+4,Arkla,Arkla|63_-187,False,True,True,0.115,True
+4,Arkla,Arkla|63_-187,False,False,False,0.0,False
+4,Arkla,Arkla|63_-187,False,False,False,0.0,False
+4,Michigan,Michigan|88_-169,True,False,False,0.0,False
+4,Michigan,Michigan|88_-169,False,True,True,0.515,True
+4,Michigan,Michigan|85_-172,True,True,True,0.425,True
+4,Michigan,Michigan|88_-169,False,True,True,0.73,True
+4,Michigan,Michigan|85_-172,True,False,False,0.0,False
+4,Michigan,Michigan|88_-169,False,True,True,0.315,True
+4,Michigan,Michigan|88_-169,True,False,False,0.0,False
+4,Michigan,Michigan|88_-169,True,False,False,0.0,False
+4,Michigan,Michigan|88_-169,True,False,False,0.0,False
+4,Michigan,Michigan|88_-169,True,False,False,0.015,False
+4,Michigan,Michigan|88_-169,True,False,False,0.0,False
+4,Gulf Coast,Gulf Coast|66_-182,False,False,False,0.0,False
+4,Williston,Williston|94_-211,False,True,True,0.34,True
+4,Williston,Williston|94_-210,True,False,True,0.015,False
+4,Williston,Williston|93_-210,False,True,True,0.67,True
+4,Powder River,Powder River|91_-213,False,True,True,0.56,True
+4,Williston,Williston|96_-211,False,True,False,0.03,True
+4,Williston,Williston|96_-211,True,False,False,0.0,False
+4,Williston,Williston|96_-211,True,True,True,0.315,True
+4,Williston,Williston|93_-210,False,True,True,0.09,True
+4,Williston,Williston|94_-210,False,True,True,0.47,True
+4,Williston,Williston|96_-211,False,True,True,0.305,True
+4,Denver,Denver|82_-206,True,False,False,0.0,False
+4,Denver,Denver|82_-206,False,True,True,0.64,True
+4,Denver,Denver|82_-206,True,False,False,0.0,False
+4,Denver,Denver|82_-206,False,True,False,0.04,True
+4,Denver,Denver|82_-206,True,False,False,0.0,False
+4,Denver,Denver|82_-206,False,True,False,0.015,False
+4,Denver,Denver|82_-206,False,False,False,0.0,False
+4,Denver,Denver|82_-206,False,True,True,0.41,True
+4,Denver,Denver|82_-206,True,False,True,0.0,False
+4,Denver,Denver|82_-206,True,True,True,0.255,True
+4,Denver,Denver|82_-206,True,True,True,0.29,True
+4,Denver,Denver|82_-206,False,True,True,0.48,True
+4,Denver,Denver|82_-206,True,False,False,0.0,False
+4,San Juan,San Juan|q146_-432,False,True,True,0.045,True
+4,San Juan,San Juan|71_-215,False,True,True,0.12,True
+4,San Juan,San Juan|72_-215,False,False,False,0.005,False
+4,San Juan,San Juan|72_-217,True,True,True,0.14,True
+4,San Juan,San Juan|72_-215,False,False,False,0.0,False
+4,San Juan,San Juan|72_-217,False,True,True,0.2,True
+4,San Juan,San Juan|72_-215,False,False,True,0.1,True
+4,San Juan,San Juan|71_-215,False,False,False,0.0,False
+4,San Juan,San Juan|72_-215,False,False,False,0.0,False
+4,San Juan,San Juan|72_-215,True,True,True,0.77,True
+4,San Juan,San Juan|72_-215,False,True,True,0.01,False
+4,San Juan,San Juan|72_-217,False,True,True,0.495,True
+4,San Juan,San Juan|72_-217,False,False,False,0.0,False
+4,Permian,Permian|64_-209,False,False,False,0.01,False
+4,Permian,Permian|64_-209,False,False,False,0.0,False
+4,Williston,Williston|92_-200,False,False,True,0.0,False
+4,Williston,Williston|97_-203,True,True,False,0.04,True
+4,Williston,Williston|92_-199,False,False,False,0.0,False
+4,Anadarko,Anadarko|73_-200,True,True,True,0.32,True
+4,Southern Oklahoma,Southern Oklahoma|69_-197,False,False,True,0.005,False
+4,Anadarko,Anadarko|71_-196,False,True,True,0.52,True
+4,Chautauqua Platform,Chautauqua Platform|71_-193,True,True,True,0.12,True
+4,Chautauqua Platform,Chautauqua Platform|70_-193,False,False,False,0.0,False
+4,Chautauqua Platform,Chautauqua Platform|71_-192,True,True,True,0.385,True
+4,Southern Oklahoma,Southern Oklahoma|69_-196,False,True,True,0.05,True
+4,Southern Oklahoma,Southern Oklahoma|69_-196,False,True,True,0.265,True
+4,Southern Oklahoma,Southern Oklahoma|69_-196,False,True,True,0.295,True
+4,Chautauqua Platform,Chautauqua Platform|71_-193,True,False,False,0.0,False
+4,Chautauqua Platform,Chautauqua Platform|71_-193,False,False,False,0.0,False
+4,Anadarko,Anadarko|71_-196,False,True,True,0.31,True
+4,Anadarko,Anadarko|71_-196,False,True,True,0.23,True
+4,Southern Oklahoma,Southern Oklahoma|69_-196,False,True,False,0.035,True
+4,Southern Oklahoma,Southern Oklahoma|69_-196,True,True,True,0.06,True
+4,Southern Oklahoma,Southern Oklahoma|69_-196,False,True,True,0.37,True
+4,Anadarko,Anadarko|73_-200,False,False,False,0.005,False
+4,Chautauqua Platform,Chautauqua Platform|71_-193,False,True,True,0.125,True
+4,Chautauqua Platform,Chautauqua Platform|70_-193,False,True,True,0.41,True
+4,Southern Oklahoma,Southern Oklahoma|69_-197,False,True,True,0.475,True
+4,Southern Oklahoma,Southern Oklahoma|69_-197,False,True,True,0.045,True
+4,Southern Oklahoma,Southern Oklahoma|67_-196,True,False,False,0.0,False
+4,Southern Oklahoma,Southern Oklahoma|67_-196,True,False,False,0.0,False
+4,Southern Oklahoma,Southern Oklahoma|67_-196,True,True,False,0.065,True
+4,Southern Oklahoma,Southern Oklahoma|67_-196,True,True,False,0.135,True
+4,Southern Oklahoma,Southern Oklahoma|67_-196,True,False,False,0.0,False
+4,Southern Oklahoma,Southern Oklahoma|67_-196,False,False,True,0.02,True
+4,Southern Oklahoma,Southern Oklahoma|67_-196,False,True,True,0.39,True
+4,Chautauqua Platform,Chautauqua Platform|71_-193,False,True,False,0.03,True
+4,Chautauqua Platform,Chautauqua Platform|73_-192,False,True,True,0.11,True
+4,Chautauqua Platform,Chautauqua Platform|71_-192,False,True,True,0.5,True
+4,Chautauqua Platform,Chautauqua Platform|71_-193,False,True,True,0.115,True
+4,Chautauqua Platform,Chautauqua Platform|70_-193,True,False,False,0.0,False
+4,Chautauqua Platform,Chautauqua Platform|73_-192,False,True,True,0.14,True
+4,Chautauqua Platform,Chautauqua Platform|71_-193,True,True,False,0.055,True
+4,Southern Oklahoma,Southern Oklahoma|70_-199,False,True,True,0.155,True
+4,Chautauqua Platform,Chautauqua Platform|70_-193,True,True,True,0.1,True
+4,Chautauqua Platform,Chautauqua Platform|70_-193,True,False,False,0.0,False
+4,Southern Oklahoma,Southern Oklahoma|69_-197,False,True,True,0.165,True
+4,Southern Oklahoma,Southern Oklahoma|69_-197,False,True,False,0.015,False
+4,Anadarko,Anadarko|73_-200,True,False,True,0.055,True
+4,Chautauqua Platform,Chautauqua Platform|71_-193,False,True,False,0.065,True
+4,Southern Oklahoma,Southern Oklahoma|69_-197,False,True,True,0.085,True
+4,Chautauqua Platform,Chautauqua Platform|73_-192,False,False,False,0.015,False
+4,Chautauqua Platform,Chautauqua Platform|73_-192,False,False,False,0.005,False
+4,Chautauqua Platform,Chautauqua Platform|70_-193,True,False,False,0.02,True
+4,Chautauqua Platform,Chautauqua Platform|70_-193,True,False,False,0.015,False
+4,Southern Oklahoma,Southern Oklahoma|67_-196,True,True,True,0.78,True
+4,Anadarko,Anadarko|71_-196,False,True,True,0.305,True
+4,Anadarko,Anadarko|73_-200,False,False,False,0.0,False
+4,Permian,Permian|62_-207,False,False,False,0.0,False
+4,Permian,Permian|62_-205,True,False,False,0.01,False
+4,Permian,Permian|67_-205,False,True,True,0.225,True
+4,Permian,Permian|62_-206,False,False,False,0.005,False
+4,Permian,Permian|62_-206,False,True,True,0.24,True
+4,Anadarko,Anadarko|72_-203,False,False,False,0.005,False
+4,East Texas,East Texas|63_-191,False,True,True,0.47,True
+4,East Texas,East Texas|64_-192,False,True,True,0.725,True
+4,East Texas,East Texas|63_-191,False,False,False,0.0,False
+4,East Texas,East Texas|64_-189,False,True,True,0.205,True
+4,East Texas,East Texas|65_-190,False,True,True,0.565,True
+4,East Texas,East Texas|65_-190,False,False,False,0.0,False
+4,East Texas,East Texas|62_-193,False,False,False,0.0,False
+4,East Texas,East Texas|62_-193,False,True,True,0.87,True
+4,East Texas,East Texas|62_-193,True,True,False,0.185,True
+4,East Texas,East Texas|65_-190,False,False,True,0.0,False
+4,Gulf Coast,Gulf Coast|57_-196,False,False,False,0.0,False
+4,Gulf Coast,Gulf Coast|57_-196,False,False,False,0.0,False
+4,Anadarko,Anadarko|72_-203,False,True,True,0.015,True
+4,Gulf Coast,Gulf Coast|54_-195,True,True,False,0.05,True
+4,East Texas,East Texas|63_-193,False,True,True,0.035,True
+4,Gulf Coast,Gulf Coast|54_-195,False,False,False,0.005,False
+4,East Texas,East Texas|63_-191,False,True,True,0.435,True
+4,Anadarko,Anadarko|72_-202,False,False,False,0.0,False
+4,Permian,Permian|62_-205,False,True,True,0.22,True
+4,Permian,Permian|62_-206,False,True,True,0.41,True
+4,Gulf Coast,Gulf Coast|54_-195,False,True,True,0.25,True
+4,Gulf Coast,Gulf Coast|54_-195,False,True,True,0.425,True
+4,East Texas,East Texas|66_-189,False,True,True,0.195,True
+4,East Texas,East Texas|65_-190,False,False,False,0.0,False
+4,East Texas,East Texas|65_-190,False,True,True,0.42,True
+4,East Texas,East Texas|65_-190,False,True,True,0.025,True
+4,East Texas,East Texas|65_-190,False,False,False,0.0,False
+4,Gulf Coast,Gulf Coast|59_-189,True,True,True,0.165,True
+4,Gulf Coast,Gulf Coast|54_-195,True,True,True,0.025,True
+4,Permian,Permian|62_-206,False,False,True,0.0,False
+4,Permian,Permian|62_-206,False,True,False,0.01,False
+4,Permian,Permian|62_-206,True,True,True,0.44,True
+4,Permian,Permian|67_-205,False,True,True,0.345,True
+4,Permian,Permian|67_-205,False,True,True,0.855,True
+4,Permian,Permian|67_-205,False,False,False,0.0,False
+4,Permian,Permian|67_-205,False,False,False,0.0,False
+4,Gulf Coast,Gulf Coast|57_-194,True,False,False,0.005,False
+4,Gulf Coast,Gulf Coast|57_-194,False,True,True,0.065,True
+4,Permian,Permian|66_-203,True,False,False,0.0,False
+4,Permian,Permian|66_-203,True,False,False,0.0,False
+4,East Texas,East Texas|64_-192,True,True,False,0.055,True
+4,Gulf Coast,Gulf Coast|58_-194,False,True,True,0.17,True
+4,Gulf Coast,Gulf Coast|58_-196,False,True,True,0.27,True
+4,Anadarko,Anadarko|72_-203,False,False,False,0.0,False
+4,Anadarko,Anadarko|72_-202,False,False,True,0.0,False
+4,Anadarko,Anadarko|72_-202,True,True,True,0.485,True
+4,Gulf Coast,Gulf Coast|58_-196,False,True,True,0.01,False
+4,Gulf Coast,Gulf Coast|58_-196,False,True,True,0.835,True
+4,Anadarko,Anadarko|72_-202,False,False,True,0.0,False
+4,East Texas,East Texas|63_-191,False,True,True,0.055,True
+4,East Texas,East Texas|66_-189,False,False,False,0.0,False
+4,Gulf Coast,Gulf Coast|58_-194,False,True,True,0.255,True
+4,East Texas,East Texas|62_-193,True,True,False,0.115,True
+4,Permian,Permian|62_-206,True,False,False,0.0,False
+4,Paradox,Paradox|75_-220,False,True,True,0.32,True
+4,Paradox,Paradox|78_-223,False,True,True,0.12,True
+4,Paradox,Paradox|78_-223,True,True,True,0.06,True
+4,Paradox,Paradox|77_-219,False,True,True,0.125,True
+4,Paradox,Paradox|76_-222,True,False,False,0.0,False
+4,Paradox,Paradox|76_-222,False,False,False,0.0,False
+4,Paradox,Paradox|76_-222,False,False,False,0.0,False
+4,Paradox,Paradox|76_-222,False,False,False,0.0,False
+4,Paradox,Paradox|77_-219,False,True,True,0.475,True
+4,Paradox,Paradox|78_-223,False,True,True,0.02,True
+4,Paradox,Paradox|75_-220,False,False,False,0.01,False
+4,Paradox,Paradox|75_-220,False,False,False,0.0,False
+4,Paradox,Paradox|76_-222,False,True,True,0.195,True
+4,Paradox,Paradox|75_-220,False,True,True,0.36,True
+4,Paradox,Paradox|75_-220,False,False,True,0.015,False
+4,Paradox,Paradox|75_-220,False,True,True,0.71,True
+4,Paradox,Paradox|78_-221,False,True,True,0.205,True
+4,Wind River,Wind River|85_-214,False,False,True,0.0,False
+4,Wind River,Wind River|85_-214,False,False,False,0.005,False
+4,Powder River,Powder River|86_-210,False,False,True,0.0,False
+4,Big Horn,Big Horn|88_-219,True,False,False,0.0,False
+4,Powder River,Powder River|85_-213,True,False,True,0.005,False
+4,Wind River,Wind River|84_-216,False,True,True,0.085,True
+4,Wind River,Wind River|85_-214,False,False,True,0.0,False
+4,Big Horn,Big Horn|87_-217,True,False,True,0.0,False
+4,Wind River,Wind River|85_-214,False,True,True,0.005,False
+4,Big Horn,Big Horn|87_-217,True,False,False,0.0,False
+4,Big Horn,Big Horn|87_-217,False,False,True,0.0,False
+4,Wind River,Wind River|85_-214,True,False,True,0.0,False
+4,Big Horn,Big Horn|87_-217,True,False,False,0.0,False
+4,Wind River,Wind River|85_-214,False,True,True,0.225,True
+4,Big Horn,Big Horn|88_-219,True,False,False,0.0,False
+4,Big Horn,Big Horn|88_-219,True,False,False,0.0,False
+4,Powder River,Powder River|88_-210,False,True,True,0.685,True
+4,Big Horn,Big Horn|87_-217,False,True,True,0.385,True
+4,Greater Green River,Greater Green River|82_-218,True,False,True,0.0,False
+4,Big Horn,Big Horn|88_-219,True,False,False,0.0,False
+4,Powder River,Powder River|88_-210,False,True,True,0.285,True
+4,Powder River,Powder River|88_-210,False,True,True,0.215,True
+4,Big Horn,Big Horn|87_-217,True,False,False,0.0,False
+4,Wind River,Wind River|85_-214,True,False,False,0.0,False
+4,Big Horn,Big Horn|87_-217,True,False,False,0.0,False
+4,Powder River,Powder River|86_-210,False,False,False,0.0,False
+4,Powder River,Powder River|86_-210,False,False,False,0.0,False
+4,Greater Green River,Greater Green River|82_-218,False,False,False,0.0,False
+4,Powder River,Powder River|88_-210,True,False,True,0.0,False
+4,Wind River,Wind River|84_-216,True,False,False,0.0,False
+4,Wind River,Wind River|84_-214,False,False,False,0.0,False
+4,Powder River,Powder River|89_-215,False,True,True,0.37,True
+4,Wind River,Wind River|85_-214,False,False,False,0.0,False
+4,Wind River,Wind River|86_-219,False,False,False,0.0,False
+4,Wind River,Wind River|86_-219,False,False,True,0.0,False
+4,Wind River,Wind River|85_-214,False,False,False,0.0,False
+4,Powder River,Powder River|89_-215,False,True,False,0.195,True
+4,Wind River,Wind River|84_-216,False,True,True,0.455,True
+4,Wind River,Wind River|84_-216,False,False,False,0.0,False
+4,Wind River,Wind River|85_-214,False,False,False,0.0,False
+4,Powder River,Powder River|86_-210,True,True,True,0.07,True
+4,Big Horn,Big Horn|89_-220,True,False,False,0.0,False
+4,Big Horn,Big Horn|87_-217,True,False,False,0.005,False
+4,Wind River,Wind River|85_-214,False,True,True,0.07,True
+4,Wind River,Wind River|85_-214,False,False,True,0.01,False
+4,Big Horn,Big Horn|87_-217,False,True,True,0.005,False
+4,Powder River,Powder River|86_-210,True,True,True,0.285,True
+4,Wind River,Wind River|85_-214,False,True,True,0.165,True
+4,Powder River,Powder River|88_-210,False,True,True,0.125,True
+4,Big Horn,Big Horn|89_-220,True,False,False,0.0,False
+4,Powder River,Powder River|86_-211,False,True,True,0.14,True
+4,Powder River,Powder River|86_-211,False,True,True,0.065,True

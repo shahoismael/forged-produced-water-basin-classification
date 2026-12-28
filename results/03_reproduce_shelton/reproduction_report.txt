@@ -1,0 +1,27 @@
+PAPER C - REPRODUCTION OF SHELTON ET AL. (2021)
+============================================================
+
+A. THEIR DATA
+  Seven inputs: 58,540 reports, 50,940 after outlier removal, 45,846 train, 5,094 test, 20 basins
+  Nine inputs:  33,271 reports, 27,876 after outlier removal, 22,301 train, 5,575 test, 19 basins
+
+  Accuracy on their test set (%)
+                     model  published  ours  lowest  highest  difference  balanced_accuracy  always_largest_basin  within_2_points
+        seven inputs, gini      66.55 67.02   66.75    67.16        0.47              60.36                 14.45             True
+  seven inputs, extratrees      67.12 67.45   67.43    67.45        0.33              60.80                 14.45             True
+         nine inputs, gini      72.97 73.12   73.11    73.13        0.15              58.69                 23.48             True
+   nine inputs, extratrees      73.47 73.48   73.43    73.56        0.01              59.03                 23.48             True
+
+  Reproduction (both extratrees models within 2 points): PASS
+
+B. OUR DATA: 65,854 reports, 19 basins. Scored on the same 14,068 pilot reports; no main block is scored
+          reports     n          split  accuracy  balanced_accuracy
+        all pilot 14068   random split     69.79              62.29
+        all pilot 14068 split by block     49.94              37.60
+  over 10 km away  6575   random split     71.81              60.79
+  over 10 km away  6575 split by block     50.83              37.81
+  Drop from random split to split by block, all pilot reports: accuracy 19.9 points, balanced accuracy 24.7 points
+  Drop from random split to split by block, reports over 10 km away: accuracy 21.0 points, balanced accuracy 23.0 points
+
+Software: Python 3.11.9, scikit-learn 1.9.0, numpy 1.26.2. Time this run: 7 min
+Files written to: results\03_reproduce_shelton

@@ -1,0 +1,69 @@
+basin,reports,blocks,blocks_with_10,largest_block,fields,kept
+Williston,10167,147,66,0.103,601,True
+Gulf Coast,8615,161,101,0.063,985,True
+Greater Green River,8016,47,31,0.118,364,True
+Permian,7891,81,58,0.109,830,True
+Powder River,4843,45,34,0.186,571,True
+Anadarko,3861,104,55,0.212,418,True
+Chautauqua Platform,3795,26,23,0.193,557,True
+Wind River,2902,19,15,0.225,180,True
+Big Horn,2705,16,14,0.204,234,True
+Central Kansas Uplift,2425,16,12,0.188,320,True
+Illinois,1971,76,26,0.145,158,True
+Arkla,1670,24,16,0.238,168,True
+East Texas,1656,28,16,0.313,117,True
+Denver,1326,49,26,0.124,292,True
+San Juan,1266,23,17,0.524,88,True
+Southern Oklahoma,818,18,12,0.252,118,True
+Sedgwick,713,13,10,0.281,118,True
+Uinta,681,18,9,0.37,76,False
+Paradox,631,32,17,0.25,103,True
+Michigan,583,54,15,0.115,100,True
+Sweetgrass Arch,446,23,11,0.276,98,False
+Piceance,442,15,9,0.296,49,False
+Appalachian,357,80,9,0.104,42,False
+Nemaha Uplift,338,9,3,0.541,48,False
+San Joaquin,297,12,9,0.266,43,False
+Central Montana Uplift,278,28,9,0.212,75,False
+Palo Duro,265,33,5,0.223,46,False
+Laramie,255,7,6,0.396,27,False
+Amarillo Arch,238,9,4,0.475,10,False
+Arkoma,219,12,5,0.416,29,False
+Raton,178,10,2,0.404,2,False
+Bend Arch,158,18,7,0.165,51,False
+Cherokee,154,8,2,0.63,28,False
+Los Angeles,139,5,3,0.691,18,False
+Black Warrior,122,17,4,0.213,22,False
+Las Animas Arch,99,11,5,0.273,11,False
+Hannah,88,6,4,0.273,18,False
+Fort Worth,86,9,4,0.279,34,False
+Wyoming Thrust Belt,81,10,1,0.457,12,False
+Cook Inlet,75,7,3,0.48,7,False
+North Park,74,7,1,0.689,12,False
+Black Mesa,67,12,3,0.269,5,False
+Chadron Arch,66,17,2,0.227,13,False
+Ventura,61,7,3,0.328,25,False
+Salina,58,9,3,0.276,7,False
+South Florida,53,10,1,0.604,8,False
+Great Basin,50,16,1,0.22,10,False
+Forest City,47,16,1,0.213,9,False
+Llano Uplift,41,6,2,0.39,16,False
+Wasatch Plateau,38,12,1,0.342,9,False
+Ouachita Thrust,25,9,0,0.2,8,False
+Atlantic Coastal Plain,22,12,0,0.182,0,False
+Santa Maria,20,2,1,0.8,4,False
+Alaska North Slope,17,6,0,0.529,4,False
+Snake River,12,6,0,0.5,3,False
+Sierra Grande Uplift,8,4,0,0.5,1,False
+Sacramento,8,4,0,0.5,5,False
+Sioux Uplift,5,4,0,0.4,0,False
+Cuyama,5,1,0,1.0,2,False
+Shirley,5,3,0,0.4,2,False
+Salinas,4,2,0,0.5,2,False
+Bethel,4,1,0,1.0,1,False
+Basin and Range,3,1,0,1.0,0,False
+Southern Alaska,2,1,0,1.0,0,False
+Western Columbia,2,1,0,1.0,1,False
+Gulf of Alaska,2,1,0,1.0,0,False
+Copper River,1,1,0,1.0,0,False
+Puget Sound,1,1,0,1.0,0,False

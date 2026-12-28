@@ -1,0 +1,5 @@
+model,published,ours,lowest,highest,difference,balanced_accuracy,always_largest_basin,within_2_points
+"seven inputs, gini",66.55,67.02,66.75,67.16,0.47,60.36,14.45,True
+"seven inputs, extratrees",67.12,67.45,67.43,67.45,0.33,60.8,14.45,True
+"nine inputs, gini",72.97,73.12,73.11,73.13,0.15,58.69,23.48,True
+"nine inputs, extratrees",73.47,73.48,73.43,73.56,0.01,59.03,23.48,True

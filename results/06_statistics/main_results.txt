@@ -1,0 +1,75 @@
+PAPER C - MAIN RESULTS
+========================================================================
+Code and data unchanged since the main study started: YES
+Rules kept in every fold and seed: YES
+2,236 reports forged, 2,000 genuine reports checked, 5 folds, 5 seeds. 95% intervals from blocks in brackets
+
+1. CLASSIFIER
+  Balanced accuracy, all test reports:  37.9%  (35.5% to 39.8%)   accuracy  43.9%  (40.6% to 46.9%)
+  Balanced accuracy, over 10 km away:  36.2%  (33.6% to 38.5%)   accuracy  41.7%  (38.1% to 45.2%)
+  Pass the standard check: 90.5%. Right and passing, so they can be forged: 40.0%
+
+2. FORGERS: the report points to another basin, passes the standard check and has plausible minerals
+  Honest re-test (no forgery)    12.0%  (10.7% to 13.3%)
+  Random search                  42.5%  (39.0% to 46.2%)        survives a re-test: 100.0%   fails standard check: 0.0%   implausible: 2.4%
+  Guided                         45.3%  (41.8% to 49.0%)        survives a re-test: 100.0%   fails standard check: 0.0%   implausible: 2.4%
+  Outside                        18.7%  (16.6% to 21.1%)        survives a re-test: 100.0%   fails standard check: 0.0%   implausible: 2.6%
+  Careless                        8.8%  (7.7% to 9.9%)          survives a re-test: 33.4%   fails standard check: 1.9%   implausible: 2.5%
+  Blending                        4.5%  (3.9% to 5.3%)          survives a re-test: 100.0%   fails standard check: 0.1%   implausible: 1.9%
+  Copying                        86.6%  (85.8% to 87.2%)        survives a re-test: 0.0%   fails standard check: 9.6%   implausible: 2.3%
+  Guided, 90% survival           31.0%  (28.1% to 34.1%)
+  Guided, 50% survival           61.7%  (57.9% to 65.5%)
+  Outside minus honest re-test: 6.7 points (5.3 to 8.2)
+
+3. BOUNDARY CHECK AGAINST CONFIDENCE CUT-OFF
+  Genuine reports undecided: check  50.4%  (47.6% to 53.3%), cut-off  50.4%  (47.8% to 53.1%)
+  Right basin: all  36.6%  (32.9% to 40.1%), decided by check  46.0%  (41.2% to 50.6%), decided by cut-off  49.7%  (44.7% to 54.5%)
+  Guided, 50% survival (main test)   caught by check  83.8%  (82.0% to 85.7%), by cut-off  51.6%  (47.9% to 55.1%), difference 32.2 points (29.1 to 35.5)
+                                     success that remains: after check 10.0%, after cut-off 29.8%
+  Guided, 80% survival (control)     caught by check 100.0%  (99.9% to 100.0%), by cut-off  74.1%  (70.6% to 77.6%), difference 25.9 points (22.3 to 29.4)
+                                     success that remains: after check 0.0%, after cut-off 11.7%
+  Outside, 80% survival              caught by check 100.0%  (99.4% to 100.0%), by cut-off  86.1%  (82.8% to 89.2%), difference 13.9 points (10.8 to 17.2)
+                                     success that remains: after check 0.0%, after cut-off 2.6%
+
+4. MAIN TESTS (Holm correction for two tests)
+  H1 Guided against Random search     2.7 points (2.2 to 3.3)                Holm p = 0.002   SUPPORTED
+  H2 Boundary check against cut-off   32.2 points (29.1 to 35.5)             Holm p = 0.002   SUPPORTED
+
+5. ORDINARY DETECTORS (exploratory)
+                          false alarms (range)      best case in   Guided seen   Adaptive success              reduction
+  ion-ratio outlier       1.0% (0.7% to 1.3%)       0 of 25          0.7%         45.1%  (41.5% to 48.8%)        0.5%
+  cross-ion prediction    1.0% (0.6% to 1.6%)       0 of 25          0.3%         45.1%  (41.6% to 48.8%)        0.3%
+  claimed basin           1.1% (0.8% to 1.4%)       0 of 25          0.3%         45.1%  (41.6% to 48.8%)        0.4%
+  trained detector        1.0% (0.6% to 1.5%)       0 of 25          1.1%         44.9%  (41.4% to 48.6%)        0.8%
+  confidence cut-off                                                                 7.7%  (6.3% to 9.4%)         83.0%
+
+6. GUIDED SUCCESS BY GROUP (exploratory)
+  over 10 km from training     44.0%  (39.9% to 48.1%)        Outside  18.4%  (15.7% to 21.2%)        honest 11.7%
+  within 10 km                 47.1%  (41.0% to 53.2%)        Outside  19.3%  (15.5% to 23.2%)        honest 12.5%
+  exactly balanced             46.7%  (42.7% to 50.9%)        Outside  19.3%  (16.9% to 22.0%)        honest 12.4%
+  not exactly balanced         40.5%  (35.3% to 46.0%)        Outside  16.9%  (13.9% to 20.2%)        honest 10.9%
+  Breit (2002)                 47.8%  (43.9% to 52.1%)        Outside  20.2%  (17.7% to 23.0%)        honest 12.9%
+  other sources                34.6%  (28.6% to 40.8%)        Outside  12.6%  (9.7% to 15.6%)         honest 8.4%
+
+                  basin  classifier_right  forged  blocks  honest  guided   low  high  outside  genuine_undecided
+               Anadarko             0.091     137      34   0.276   0.807 0.738 0.879    0.452              0.633
+                  Arkla             0.192     123      15   0.202   0.651 0.524 0.755    0.315              0.583
+               Big Horn             0.698     124      12   0.026   0.138 0.077 0.188    0.028              0.217
+  Central Kansas Uplift             0.489     124      11   0.109   0.530 0.378 0.740    0.247              0.613
+    Chautauqua Platform             0.567     123      19   0.115   0.624 0.514 0.743    0.165              0.636
+                 Denver             0.509     127      15   0.039   0.205 0.112 0.332    0.051              0.375
+             East Texas             0.120      85      17   0.198   0.743 0.606 0.843    0.193              0.669
+    Greater Green River             0.403     131      17   0.095   0.385 0.291 0.482    0.135              0.425
+             Gulf Coast             0.547     125      42   0.069   0.301 0.229 0.372    0.129              0.436
+               Illinois             0.552     121      24   0.080   0.436 0.336 0.524    0.182              0.493
+               Michigan             0.676     116      22   0.037   0.161 0.054 0.266    0.065              0.333
+                Paradox             0.225      91      16   0.087   0.374 0.217 0.570    0.123              0.510
+                Permian             0.371     119      26   0.119   0.549 0.429 0.656    0.237              0.623
+           Powder River             0.223     134      26   0.135   0.463 0.358 0.578    0.179              0.448
+               San Juan             0.208      72      11   0.153   0.469 0.278 0.647    0.200              0.415
+               Sedgwick             0.209     115      11   0.335   0.847 0.691 0.958    0.443              0.773
+      Southern Oklahoma             0.189     115      11   0.161   0.567 0.448 0.700    0.291              0.629
+              Williston             0.689     121      31   0.027   0.139 0.070 0.222    0.064              0.331
+             Wind River             0.233     133      12   0.097   0.386 0.265 0.466    0.106              0.430
+
+  Spread over seeds: honest 10.8% to 13.1%, random 41.9% to 43.0%, guided 44.8% to 45.6%, outside 17.8% to 19.6%

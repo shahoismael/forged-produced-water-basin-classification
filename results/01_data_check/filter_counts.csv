@@ -1,0 +1,11 @@
+step,rows_left,rows_removed
+All rows in version 3.0,113135,0
+"Remove geothermal, injection, groundwater",112611,524
+Remove undefined well type,112611,0
+Remove time-series samples,112352,259
+Keep only reports with all six ions and TDS,72822,39530
+Remove unconfirmed units,72822,0
+Set aside reports with a zero (second analysis),72822,0
+Remove impossible values,72179,643
+Remove reports with no basin,72178,1
+Remove exact duplicates,71899,279
