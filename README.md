@@ -1,5 +1,12 @@
 # forged-produced-water-basin-classification
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727898.svg)](https://doi.org/10.5281/zenodo.25727898)
+[![Release](https://img.shields.io/github/v/release/shahoismael/forged-produced-water-basin-classification)](https://github.com/shahoismael/forged-produced-water-basin-classification/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
+[![scikit-learn 1.9.0](https://img.shields.io/badge/scikit--learn-1.9.0-orange.svg)](https://scikit-learn.org/)
+[![Data: USGS](https://img.shields.io/badge/Data-USGS%20NPWGD%20v3.0-green.svg)](https://doi.org/10.5066/P9DSRCZJ)
+
 Code and results for:
 
 > **Produced-water analyses forged within laboratory error can mislead machine learning classification of basin of origin**
